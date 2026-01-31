@@ -7,7 +7,7 @@ class ViewController: UIViewController {
         super.viewDidLoad()
         self.view.backgroundColor = .red
         let button = UIButton(type: .system)
-        button.addTarget(self, action: #selector(click), for: .touchUpInside)
+        button.addTarget(self, action: #selector(gotoTestVc), for: .touchUpInside)
         button.frame = CGRect(x: 100, y: 100, width: 100, height: 100)
         button.setTitle("登陆", for: .normal)
         self.view.addSubview(button)
@@ -43,6 +43,11 @@ class ViewController: UIViewController {
         let vc = WebAuthViewController(apiKey: "MjvAL0irYVUSJv96tkGkoRjEK-6KPcrw6MuXwG2oho8", onResult: { result in
             print(result)
         })
+        present(UINavigationController(rootViewController: vc), animated: true)
+    }
+    
+    @objc func gotoTestVc(){
+        let vc = SkydivingStyleViewController()
         present(UINavigationController(rootViewController: vc), animated: true)
     }
     
