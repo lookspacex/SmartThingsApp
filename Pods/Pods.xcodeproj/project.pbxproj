@@ -1,0 +1,2476 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		458B188365A307B3C128ABF524D1A3E3 /* GoogleUserMessagingPlatform */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 494323119884EB0B33393F4AFAC354D0 /* Build configuration list for PBXAggregateTarget "GoogleUserMessagingPlatform" */;
+			buildPhases = (
+				1CD03B4C28D4CB4D9497BEAC2ED82F87 /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+				06049643401F350837FA886CCDCEC7D4 /* PBXTargetDependency */,
+			);
+			name = GoogleUserMessagingPlatform;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		02B77E123A1E87AB29A91300E929E03C /* SVIndefiniteAnimatedView.h in Headers */ = {isa = PBXBuildFile; fileRef = 3AFE633A9F3A12078925F2092AAAC0F8 /* SVIndefiniteAnimatedView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		0365154073DC574710DD56B29CA6A9E0 /* KeychainAccess-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = CADFC183254954A0143D0CD387668525 /* KeychainAccess-umbrella.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		03B827701E09296D2EF4084429A731E9 /* ConstraintMakerExtendable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A66CD89282DA313046A79D621165021 /* ConstraintMakerExtendable.swift */; };
+		05958A7F00CC15F497B1DCC58FC7A1BC /* Alamofire-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = BF99D7F7D73B2DCCFD37ABB766224ABD /* Alamofire-dummy.m */; };
+		07DD53BCCD42D098B71FEEA5AD2C12A0 /* UILayoutSupport+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FC49520B1FA2A73C1257CC9998FB764 /* UILayoutSupport+Extensions.swift */; };
+		0B782DDAD35AF85D6483412B8F0BF0AA /* ConstraintLayoutSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = CABDDD308F6E8D216BD494488A41DB60 /* ConstraintLayoutSupport.swift */; };
+		0DAFF6AA3980FD7F8547FB574F83B037 /* SnapKit-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 2C40C7FA3EAE11BCE931B7BC45F434CF /* SnapKit-umbrella.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		0DB6F3625769FFFDE38E93F1CE63DA2D /* DispatchQueue+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = D39106A826CFA47A0A1CD76AE622F89F /* DispatchQueue+Alamofire.swift */; };
+		10785689A8EF053D1B03CF5491EFFEB8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 06DBDB096C1938EF40B9FF76769148F2 /* PrivacyInfo.xcprivacy */; };
+		18FD2848AA240D412A42CE34FA119EA0 /* DownloadRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = C332E4CCBBC521F4C27CDBE1B58C4195 /* DownloadRequest.swift */; };
+		1C30E2BF3980E0B29359B2F2DCB7A57A /* EventMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFC95FFD82E8DC6B5E20FE492F9D7F15 /* EventMonitor.swift */; };
+		1D87D8833208F72F155C60BB14AB6733 /* RedirectHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D42EABA6B90BEFC6D3D263CD12012E7 /* RedirectHandler.swift */; };
+		1F1EF3C260FBDCC2A837A996DEC2E4FA /* HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = C83FC3EC357105CFBAD45779A67EEBB1 /* HTTPMethod.swift */; };
+		27B2531569839175D7CF39FC124946AC /* Disk+Codable.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDD1CD82C99A0641908595EB36E546F9 /* Disk+Codable.swift */; };
+		29528233D79DCBD33C91E88FF6F47A4B /* DataStreamRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C92C31FB4342095EAEB4902B077AD00 /* DataStreamRequest.swift */; };
+		2EE2CD7CA29A527562C64F12CFAB0BA0 /* Disk+VolumeInformation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A77E93A41DE1F68E5E3F1AB14C8DBF2 /* Disk+VolumeInformation.swift */; };
+		2F5F9254E75397749B6F90CAF564DC1F /* ConstraintMakerPrioritizable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71B69F714AE6327BCEC40834D1CAC6FE /* ConstraintMakerPrioritizable.swift */; };
+		2F6F1F81F6C33CA11A0F11F5B093D9CE /* Disk+[Data].swift in Sources */ = {isa = PBXBuildFile; fileRef = DACC262922C4EB9EAD6EB8828AADE46D /* Disk+[Data].swift */; };
+		347EE32B9F8C36E063A980A873F5E00D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B7627DC405CF6E081775D6688EC75711 /* PrivacyInfo.xcprivacy */; };
+		3AA27EFBCA28E0D3FAFA3BA23F9C2A76 /* StringEncoding+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2F32AF827B15FAD1A39224C91CAB191 /* StringEncoding+Alamofire.swift */; };
+		3ABC064C17A4E752C7142B2047BE0523 /* RequestInterceptor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E13244F128125985E98A868BC000F1AF /* RequestInterceptor.swift */; };
+		3ACD20B11A890C63F19DCA4798561FE4 /* SVProgressHUD.m in Sources */ = {isa = PBXBuildFile; fileRef = 76F1FB7F2A66C9808FB6C3CEFFD538EE /* SVProgressHUD.m */; };
+		3B047C27DB48E1687D9682985EB6EF92 /* ConstraintInsetTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF749BAA274AF3697FE504081644841 /* ConstraintInsetTarget.swift */; };
+		3D7AD9BE062F9335276D43B7821E4646 /* ConstraintMakerEditable.swift in Sources */ = {isa = PBXBuildFile; fileRef = C22443CD0677548EC09D122D569E17CF /* ConstraintMakerEditable.swift */; };
+		41514EE64374C7FB6E19B45D45DA30B3 /* ConstraintOffsetTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 357D9ABA6209FCD8675C485A6A857B60 /* ConstraintOffsetTarget.swift */; };
+		4527D75219102B71AA915279B8B3E126 /* SessionDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FA00B8904422A21B5C104422440A585 /* SessionDelegate.swift */; };
+		488EA4BBC3282D4D33DF1BC69E1CF502 /* ParameterEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0B22F7CF4A55430328558F45365B3F6 /* ParameterEncoder.swift */; };
+		4B2B7AE228F88AC40795A9C8122485EA /* ConstraintConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5A45AAC035677C78BCD883EF18B7867 /* ConstraintConfig.swift */; };
+		50761F5BC09B71C27D746E17E666A6E9 /* LayoutConstraintItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 960AC68E85DC240A224510A0C9E7DE8F /* LayoutConstraintItem.swift */; };
+		547D59F17908056C10D4FEFA4ECF9C91 /* ConstraintLayoutGuideDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BD67BEB1A84FF3A75032485DE07E185 /* ConstraintLayoutGuideDSL.swift */; };
+		56FD830BB8A6A0674FB6CBB01A576C0A /* Request.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FBC229365FC437193453E43E8BE7553 /* Request.swift */; };
+		571F49030CEC9F225AECC224F5A02CCC /* Disk-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F16F073B0E22BC3FB52211BEA37C9176 /* Disk-umbrella.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5B3B5DFDA61A90FC0423CB4931149C50 /* URLSessionConfiguration+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEEF5E4397EA690B3C58252E8F6FA95D /* URLSessionConfiguration+Alamofire.swift */; };
+		5CFEFF08222DC24E190B310BA7B66DC2 /* ConstraintMakerFinalizable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749292DF05A693604E89F82B1FA804CB /* ConstraintMakerFinalizable.swift */; };
+		5D60D348F440420C78538A4A0241E91A /* Response.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7DB7CE2102124C94B2172DBBE5DCAD1 /* Response.swift */; };
+		5DB51E5A28FE672A0ACA8A9B10A5EB90 /* ConstraintConstantTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3623C27F6FDB87BA66B4423A1813A0 /* ConstraintConstantTarget.swift */; };
+		6323C33C8E13DA9D244EBCBA256AAC99 /* ConstraintViewDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD6AB0E3B085A718AF6335F59A2343EA /* ConstraintViewDSL.swift */; };
+		688D3B76DCB9CA531CDE210CF718FBC6 /* Debugging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D78A7FC94699265B39FDC1AB011C7CA /* Debugging.swift */; };
+		68C0DE5F6DF0F2FF9DD0E4E31205663F /* NetworkReachabilityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CBB339D8E967FDFC2CA120FD70B2DA1 /* NetworkReachabilityManager.swift */; };
+		6A8816A9BD17085FB1B6E96584B591DB /* SVRadialGradientLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = CCFE4A91BF2DE6273D44C107325F4E8A /* SVRadialGradientLayer.m */; };
+		712FAD7E9E1022FE6DEAA5809094C820 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A2C8719D3CBBCCABE8CC4D2CEF4F05B7 /* PrivacyInfo.xcprivacy */; };
+		74786AB76D1C901F6AFF92454FB82628 /* URLRequest+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E49F72EAB2D7FA0EBF9C82454E9FB3 /* URLRequest+Alamofire.swift */; };
+		754128BB9C3B4A0DBF6B060204C2B8DD /* Pods-SmartThings-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = ED7872E902B000BAFA76A19E29C046B9 /* Pods-SmartThings-umbrella.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		7618A3FED886E8984BB4482B07E332B6 /* ConstraintMultiplierTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9577372A953014A02C2E9F0859B6F8E /* ConstraintMultiplierTarget.swift */; };
+		7B6DF0B07891BC86FE4BF2DD81EB84F8 /* Google-Mobile-Ads-SDK-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DDD97C13420863DB912A0B9153AAC366 /* Google-Mobile-Ads-SDK-dummy.m */; };
+		8253C54AEFF635142E02EA83A54CE292 /* RetryPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2316D4C18EE9DC550C771827629C2AFA /* RetryPolicy.swift */; };
+		893DC1A379E51135144E61DCB71ED5D1 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BEF4387363DEE9DBD2816BFE960F42 /* Keychain.swift */; };
+		8A13B9D23FB120E7B0D4EFE9FD62C1B8 /* ConstraintView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D3AA2DB6AB8FB86DBDCA6DA3D468A99 /* ConstraintView.swift */; };
+		8A27458AB51757C3F1A040EED82249F5 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 986890FA3722F7B2C422DFAE19E108ED /* PrivacyInfo.xcprivacy */; };
+		8CF6ACD1825B76CC114B62D93C0D6E2C /* Disk-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 42F4AE101F763A8F3A12D26C78278F60 /* Disk-dummy.m */; };
+		8D5348A1D096978585EBEECFC9956437 /* HTTPHeaders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5787D3569818B038DC7A3CD3E3294824 /* HTTPHeaders.swift */; };
+		8EEB4FB26A4BAE9A9430F6B1FCC474A0 /* ConstraintPriority.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA37041B149735291B539314EE493B51 /* ConstraintPriority.swift */; };
+		92C542195D6FAB96F07CE12709AC974C /* Concurrency.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FD260C3E5ACDC598F967EB36541CC59 /* Concurrency.swift */; };
+		93E4B60B0688051449C5E3E72A0CC633 /* Disk+Data.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A5DFE4A3BF6EF4147FFF192EB7CF0A4 /* Disk+Data.swift */; };
+		946D731575C784E94435119ACC5B9602 /* Constraint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79B59FDB576F21055A610E906081B718 /* Constraint.swift */; };
+		9DBA762BE0766F8AFB6F62624E649C7E /* URLConvertible+URLRequestConvertible.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AF6AAC7FC219B11C683543FC222D0E4 /* URLConvertible+URLRequestConvertible.swift */; };
+		9E9BBE47F387561308057939E445AEF3 /* ConstraintMakerRelatable.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEE37566DE145DBE4ED235A16E3DCD4B /* ConstraintMakerRelatable.swift */; };
+		A4ECF16B6B341717484E46AE970C7F40 /* CachedResponseHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 983E55F3D206E6E58330726BAC59B97B /* CachedResponseHandler.swift */; };
+		A5E443B8815A170C42E62A226A7EA13A /* ConstraintDescription.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDF986D701A026182C8A66122180D7B0 /* ConstraintDescription.swift */; };
+		A681FEB63D5126FEFD79803D78234552 /* ConstraintLayoutGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F38F0CD3D6399780B8455649B06187A /* ConstraintLayoutGuide.swift */; };
+		A8CA0592C27556EB1C99B1D04DF933C0 /* ConstraintLayoutSupportDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64D2255CC5BF45BAA4BAC5B012375F38 /* ConstraintLayoutSupportDSL.swift */; };
+		A929AFBBFBC5FE8DA06BF4C63FC2BD22 /* SVProgressAnimatedView.h in Headers */ = {isa = PBXBuildFile; fileRef = 6AEAB05AA6246309E2E72437DE030A28 /* SVProgressAnimatedView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A9737549B433BBC4FB22170539196820 /* AFError.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8BF509A889B251AAFCAFDAB7A5D0292 /* AFError.swift */; };
+		A9A59652D3C7EB38D098FD02431CC110 /* Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE1233855B53BC0C0C54AEFE3BE9A4 /* Alamofire.swift */; };
+		AA56A404CCE6FE4FCF7A8D3965E52AEE /* ResponseSerialization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02E1375BF5A796249377278210DC7812 /* ResponseSerialization.swift */; };
+		AA6B10CFECA631310BC407A0864D489F /* WebSocketRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64C49B5231A30463B5C0C579DFE6D721 /* WebSocketRequest.swift */; };
+		ABD75573071D56928BD1FF205FBE4233 /* UploadRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F1762619B33BE4819C973B28BFF7043 /* UploadRequest.swift */; };
+		ABDF8104BEEC2664316083306F57805C /* MultipartUpload.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F01F0AB07503D8019B2FEB4B7612F2 /* MultipartUpload.swift */; };
+		ADF969738D561CCEF9E0AF73DA4182A5 /* AlamofireExtended.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D5D959956F28543CA5FDC79FBF6FD28 /* AlamofireExtended.swift */; };
+		B06E35EE5B408FDCFBFEB00AE8FF6068 /* Protected.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60D553D406E65C8C92E0358A93BEDCD4 /* Protected.swift */; };
+		B3C29FE3EC6064D637F2E4054E5C1E92 /* Google-Mobile-Ads-SDK-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 3EED8306FFD84705FE76B7A268231CEE /* Google-Mobile-Ads-SDK-umbrella.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B55817186A4EAD1580F4C7EC8100105E /* LayoutConstraint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 855646C3A86EF34C2C5440C66CFC9635 /* LayoutConstraint.swift */; };
+		B58BE90B55D3B92327F2293999307EFD /* ConstraintLayoutGuide+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE13D8C51ECAB144E96B5D77E03E5548 /* ConstraintLayoutGuide+Extensions.swift */; };
+		B6788349594F49503001BDEF1A2C6868 /* SVRadialGradientLayer.h in Headers */ = {isa = PBXBuildFile; fileRef = 1D4225A656AE642656904FBA07CB6421 /* SVRadialGradientLayer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B6F35F0E6F724CBE21F668FEEFF1C4BB /* ConstraintItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3216063EC68F1CE014802DE3B2C5BD57 /* ConstraintItem.swift */; };
+		B9B4CBA882F187A67B3AC66690C163B4 /* Disk+UIImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECC48F263907BA31FDC2DD8655539064 /* Disk+UIImage.swift */; };
+		BCB19884E0C17EEFB5AB7725A69F30C9 /* Alamofire-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 3E67353062E74E0464EFE539C771E0D0 /* Alamofire-umbrella.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		BDE842B5A5D32DF19C90884525458D52 /* Disk+InternalHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = C56EBF534B258E8AA7FCAA324B5CFAE1 /* Disk+InternalHelpers.swift */; };
+		BFFF409C8F10E3FA5DE8E13A23E4E44B /* ConstraintRelation.swift in Sources */ = {isa = PBXBuildFile; fileRef = B95EA5ADBFF385BA5DAF1A12B74CE352 /* ConstraintRelation.swift */; };
+		C58FCD7ECB0C7D14E5E5FAB76E22EEA3 /* SVProgressAnimatedView.m in Sources */ = {isa = PBXBuildFile; fileRef = D1AB4934B1DBDEE6721F4276A80720D6 /* SVProgressAnimatedView.m */; };
+		C59D8B10EC0FA7FD974FF17C58F42187 /* ConstraintMaker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A45C6D1470A6E3FC082C29EE7A47AA /* ConstraintMaker.swift */; };
+		CD523709255081D56795EE516E059EF4 /* ConstraintDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 019C47E605028EEA3B357F5A659A8B55 /* ConstraintDSL.swift */; };
+		CDDAA0550C7E57D253488D2C32C9B271 /* Result+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2DFA8F6427AB19E029D7713357084E3 /* Result+Alamofire.swift */; };
+		CFB80B6B05D74EEAD03CB2AB55E4A098 /* OfflineRetrier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FBC012412D4782AD4DC7C24506C0D50 /* OfflineRetrier.swift */; };
+		D3B9319C676C514D4FD36B1097B586FE /* ConstraintDirectionalInsetTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CFE61FA606C2A9C6A3D60A20E82CF03 /* ConstraintDirectionalInsetTarget.swift */; };
+		D5BA6D553F4E60C202F62A41E154C8E3 /* ParameterEncoding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3980F8624C9DA10E7DA58A2CF56AEA33 /* ParameterEncoding.swift */; };
+		D60F2D4A96074CF4A53E536DC8F1EDAF /* ConstraintDirectionalInsets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06C04BF51019C1E16CBDB0661F7B113C /* ConstraintDirectionalInsets.swift */; };
+		D65C17F2BC9442408CC7B72B18920E44 /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E75DDB899F574707D4B1BF675AB7D5C /* Notifications.swift */; };
+		DA1988247D13ECED38B52765FC45D029 /* ConstraintMakerRelatable+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A54B32CC0D0EAB7CFAA09C5F35591E0 /* ConstraintMakerRelatable+Extensions.swift */; };
+		DAB2190ED2A14EAA4501351A2A33A792 /* Disk+Errors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1232CF61CF25B9803D7A8FCC787BF8E8 /* Disk+Errors.swift */; };
+		DD00760FBBAAD9289520FA28118E313F /* ConstraintRelatableTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 860DA90460258E51E9A9258A34117691 /* ConstraintRelatableTarget.swift */; };
+		DD1DAF6C3E3EEE9D4669F18DAEEF1B3E /* RequestTaskMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = F776C6CF8DE7A0221E07B3B5F06BD64F /* RequestTaskMap.swift */; };
+		DF0E837C9C6DD64CA224C1D95E04DBE4 /* Pods-SmartThings-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 9005EBA8DABD3127A6ED6E2EE0231FE0 /* Pods-SmartThings-dummy.m */; };
+		E08AFE480051220400334EF71BE2F26A /* ConstraintView+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06CA54E601AC6E7BB81F2E1546D3FC2D /* ConstraintView+Extensions.swift */; };
+		E0A629AC993C101649E27B19188FFDEB /* Disk.h in Headers */ = {isa = PBXBuildFile; fileRef = 1F46B6DC0F0D225657563242D0F5EEFD /* Disk.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E15B015757395E0457FB21210518CF12 /* DataRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C6F545A65847AD1B1978B724B82D1B0 /* DataRequest.swift */; };
+		E18A40B6977EDD191695ABC6C65C3756 /* Validation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7976EB2D54B27A7FF9AA77725D295C3F /* Validation.swift */; };
+		E1BDE5B4EF39A1A331198BB3A1E6DDE6 /* URLEncodedFormEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DE991457E6E14314DE5E5595C352FB5 /* URLEncodedFormEncoder.swift */; };
+		E4C8354A1E8C04CCF022658655D9BB15 /* MultipartFormData.swift in Sources */ = {isa = PBXBuildFile; fileRef = E132F1AE380C4CD1C84B0BB809FD4DFE /* MultipartFormData.swift */; };
+		E7A44EBAC62F50F2AF3EBC40EF5DE945 /* SVProgressHUD-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1227D190DB0CE3DE1372C124D5F9DE4A /* SVProgressHUD-dummy.m */; };
+		E859EABD408630380D8E4A91E031E9B7 /* Typealiases.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFD62346F347912F9984C4E3CC97B7C8 /* Typealiases.swift */; };
+		E878F1EFC227B38A224287E71FDE9816 /* ServerTrustEvaluation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77711D33B3DB9857232BD16E7C0B4560 /* ServerTrustEvaluation.swift */; };
+		E91507F627D5CDB1E9D9CA3565F40E7F /* ConstraintAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5CD5D3188A38BBE966CF6D1F835D473 /* ConstraintAttributes.swift */; };
+		EAC2CFA5475ECFFB4FCAC30E6CC33B1A /* KeychainAccess-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = EDBFB659412EE3AAEBF1CC252AAE9B2C /* KeychainAccess-dummy.m */; };
+		ED1EEEF998E0DDBE0FD09D263FA0E23C /* Disk+[UIImage].swift in Sources */ = {isa = PBXBuildFile; fileRef = 439A7C50AC51E9248F0E3A14A7DBF43C /* Disk+[UIImage].swift */; };
+		F19020CBA69FF938D706FFAAD735D3F7 /* Disk+Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55FA070A03A70DFE61FF47FC411F2CCD /* Disk+Helpers.swift */; };
+		F36626F21159F178A5B8644784709F8F /* SVIndefiniteAnimatedView.m in Sources */ = {isa = PBXBuildFile; fileRef = A887605C345BA2CC778946E81A1D69A9 /* SVIndefiniteAnimatedView.m */; };
+		F3BD03FB17FC905C5C0B5E2409BAFCE4 /* ConstraintInsets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 828529B90AD96B80F00A3BAC0DBA3B99 /* ConstraintInsets.swift */; };
+		F40FD11049519721266A6E2CB03C4561 /* GoogleMobileAdsPlaceholder.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C4F7271FE2BAE1C31AE5D9AF7F9EA9 /* GoogleMobileAdsPlaceholder.swift */; };
+		F5C20D3DBE10D0CBDBDE571A4E4D8D11 /* SVProgressHUD.h in Headers */ = {isa = PBXBuildFile; fileRef = 4CC44035542845A144B0B5062464EBE2 /* SVProgressHUD.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		F65893DF563D260D33302D53E7646E53 /* ConstraintPriorityTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25EFB0BC4D7ADE5438A73819E8DBF079 /* ConstraintPriorityTarget.swift */; };
+		F95C7871E1E96C50D37A39272C982159 /* Disk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2017827EC53BA3E391F848FA825B98CD /* Disk.swift */; };
+		F9F2640DA76EA0FE312AF6841A32652B /* Combine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC42156869386C244743CC8A9F3D9933 /* Combine.swift */; };
+		FAA68C36A45494F6B2861C659081EAEB /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11B9EA7A8F73B262565E157E1AA30D79 /* Session.swift */; };
+		FAF64DD4487F118EA588323E81D3CAE0 /* RequestCompression.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CD92A1C264D2A5E025D3B41DB6169FB /* RequestCompression.swift */; };
+		FB8291600829EDD30A818012FBF04EC3 /* AuthenticationInterceptor.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDB875C3ACF7838E280B65D7891217E5 /* AuthenticationInterceptor.swift */; };
+		FDCC5FF832727E627E15CCF30684EF40 /* SnapKit-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = C3D4EDFD2EB5FDF0BBA2502426F1DA80 /* SnapKit-dummy.m */; };
+		FFBD361600B173D0850CD012ADEFDDB9 /* OperationQueue+Alamofire.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAC30413F1E750856342A6C3E1D1505F /* OperationQueue+Alamofire.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		05F0C0B3D5DAC0221934EEC618F91186 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1C8D67D8B72D6BA42CCEDB648537A340;
+			remoteInfo = SVProgressHUD;
+		};
+		105B6805AF11B5C713C24F596C894BAE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 914C00A85014D51C5BD9DC8C6E07C79F;
+			remoteInfo = Disk;
+		};
+		119F417A72CC8E3C2A5ADC2B1BF1305F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 36FD0958A0EC4A0FCF599E9B22719B03;
+			remoteInfo = "Google-Mobile-Ads-SDK-GoogleMobileAdsResources";
+		};
+		1BE48B956F6CC9A63B3B5E467315644E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 976126A1CE06DC6E162563800E1BDF14;
+			remoteInfo = "Alamofire-Alamofire";
+		};
+		36BAEDA0445DCDD0161E95B6A0EEABEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EAAA1AD3A8A1B59AB91319EE40752C6D;
+			remoteInfo = Alamofire;
+		};
+		6D6F50A0B5BB6C3B80E57A2B3410CB79 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 458B188365A307B3C128ABF524D1A3E3;
+			remoteInfo = GoogleUserMessagingPlatform;
+		};
+		97707692F36B68C9551D5BB78C51622B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 63A7C675C13F87669AF56006D943998B;
+			remoteInfo = "GoogleUserMessagingPlatform-UserMessagingPlatformResources";
+		};
+		AF8C74F0C79EBD396679F72B38BEE02C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 458B188365A307B3C128ABF524D1A3E3;
+			remoteInfo = GoogleUserMessagingPlatform;
+		};
+		D4490322CB7D2B9469FBC5CFFDCDDF14 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FEA3B3A570634836C0457F3D7CEF1699;
+			remoteInfo = "Google-Mobile-Ads-SDK";
+		};
+		E9110119EBC1D86C948D10EB2C0C5123 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 19622742EBA51E823D6DAE3F8CDBFAD4;
+			remoteInfo = SnapKit;
+		};
+		EF831E57FDD95442F341C0160C3901EC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8A8DB685241263AFDF5E6B20FE67B93A;
+			remoteInfo = "SnapKit-SnapKit_Privacy";
+		};
+		F992483AA66F3347C375266A4FC8106D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 615C831BCE925ED486B225B87E44926D;
+			remoteInfo = KeychainAccess;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		019C47E605028EEA3B357F5A659A8B55 /* ConstraintDSL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintDSL.swift; path = Sources/ConstraintDSL.swift; sourceTree = "<group>"; };
+		02A1471CB6C5EA90D3EE71A7EA7B06D3 /* Pods-SmartThings.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SmartThings.release.xcconfig"; sourceTree = "<group>"; };
+		02E1375BF5A796249377278210DC7812 /* ResponseSerialization.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ResponseSerialization.swift; path = Source/Features/ResponseSerialization.swift; sourceTree = "<group>"; };
+		0357935BD44F7B1B29F2D8487BF0DAD8 /* ResourceBundle-UserMessagingPlatformResources-GoogleUserMessagingPlatform-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-UserMessagingPlatformResources-GoogleUserMessagingPlatform-Info.plist"; sourceTree = "<group>"; };
+		06C04BF51019C1E16CBDB0661F7B113C /* ConstraintDirectionalInsets.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintDirectionalInsets.swift; path = Sources/ConstraintDirectionalInsets.swift; sourceTree = "<group>"; };
+		06CA54E601AC6E7BB81F2E1546D3FC2D /* ConstraintView+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ConstraintView+Extensions.swift"; path = "Sources/ConstraintView+Extensions.swift"; sourceTree = "<group>"; };
+		06DBDB096C1938EF40B9FF76769148F2 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Source/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		085DBCE7DD98588B2ED103B1C1F36026 /* Alamofire-Alamofire */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "Alamofire-Alamofire"; path = Alamofire.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		09348B5029B403B732F29DB9C7FD283D /* Disk.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Disk.debug.xcconfig; sourceTree = "<group>"; };
+		0981B82E100F581F5A4B235B32B442A8 /* Alamofire.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Alamofire.release.xcconfig; sourceTree = "<group>"; };
+		0BB1D93CFDA33E213F25104F515D82A1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = SVProgressHUD/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		0D5D959956F28543CA5FDC79FBF6FD28 /* AlamofireExtended.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AlamofireExtended.swift; path = Source/Features/AlamofireExtended.swift; sourceTree = "<group>"; };
+		11B9EA7A8F73B262565E157E1AA30D79 /* Session.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Session.swift; path = Source/Core/Session.swift; sourceTree = "<group>"; };
+		1227D190DB0CE3DE1372C124D5F9DE4A /* SVProgressHUD-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SVProgressHUD-dummy.m"; sourceTree = "<group>"; };
+		1232CF61CF25B9803D7A8FCC787BF8E8 /* Disk+Errors.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Disk+Errors.swift"; path = "Sources/Disk+Errors.swift"; sourceTree = "<group>"; };
+		1238D877E2F9092FB31D3581A48FB0CE /* Pods-SmartThings */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "Pods-SmartThings"; path = "libPods-SmartThings.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		133CE49DDF4A5DC6CF7ED7D4B6124CE5 /* KeychainAccess-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "KeychainAccess-prefix.pch"; sourceTree = "<group>"; };
+		16CE1233855B53BC0C0C54AEFE3BE9A4 /* Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Alamofire.swift; path = Source/Alamofire.swift; sourceTree = "<group>"; };
+		1A36953B42A22A952F565B993BB1EB83 /* ResourceBundle-Alamofire-Alamofire-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-Alamofire-Alamofire-Info.plist"; sourceTree = "<group>"; };
+		1BC0AD2D3D354845F4672A7AFF60F109 /* Pods-SmartThings-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SmartThings-acknowledgements.plist"; sourceTree = "<group>"; };
+		1C92C31FB4342095EAEB4902B077AD00 /* DataStreamRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DataStreamRequest.swift; path = Source/Core/DataStreamRequest.swift; sourceTree = "<group>"; };
+		1D4225A656AE642656904FBA07CB6421 /* SVRadialGradientLayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVRadialGradientLayer.h; path = SVProgressHUD/SVRadialGradientLayer.h; sourceTree = "<group>"; };
+		1F46B6DC0F0D225657563242D0F5EEFD /* Disk.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Disk.h; path = Sources/Disk.h; sourceTree = "<group>"; };
+		1F644A589882CE240642E0A0B1EF5DED /* GoogleUserMessagingPlatform.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GoogleUserMessagingPlatform.release.xcconfig; sourceTree = "<group>"; };
+		2017827EC53BA3E391F848FA825B98CD /* Disk.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Disk.swift; path = Sources/Disk.swift; sourceTree = "<group>"; };
+		21E49F72EAB2D7FA0EBF9C82454E9FB3 /* URLRequest+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLRequest+Alamofire.swift"; path = "Source/Extensions/URLRequest+Alamofire.swift"; sourceTree = "<group>"; };
+		2316D4C18EE9DC550C771827629C2AFA /* RetryPolicy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RetryPolicy.swift; path = Source/Features/RetryPolicy.swift; sourceTree = "<group>"; };
+		25EFB0BC4D7ADE5438A73819E8DBF079 /* ConstraintPriorityTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintPriorityTarget.swift; path = Sources/ConstraintPriorityTarget.swift; sourceTree = "<group>"; };
+		2A77E93A41DE1F68E5E3F1AB14C8DBF2 /* Disk+VolumeInformation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Disk+VolumeInformation.swift"; path = "Sources/Disk+VolumeInformation.swift"; sourceTree = "<group>"; };
+		2BF749BAA274AF3697FE504081644841 /* ConstraintInsetTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintInsetTarget.swift; path = Sources/ConstraintInsetTarget.swift; sourceTree = "<group>"; };
+		2C40C7FA3EAE11BCE931B7BC45F434CF /* SnapKit-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SnapKit-umbrella.h"; sourceTree = "<group>"; };
+		2CBB339D8E967FDFC2CA120FD70B2DA1 /* NetworkReachabilityManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NetworkReachabilityManager.swift; path = Source/Features/NetworkReachabilityManager.swift; sourceTree = "<group>"; };
+		2CD92A1C264D2A5E025D3B41DB6169FB /* RequestCompression.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestCompression.swift; path = Source/Features/RequestCompression.swift; sourceTree = "<group>"; };
+		2E75DDB899F574707D4B1BF675AB7D5C /* Notifications.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Notifications.swift; path = Source/Core/Notifications.swift; sourceTree = "<group>"; };
+		2F1762619B33BE4819C973B28BFF7043 /* UploadRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = UploadRequest.swift; path = Source/Core/UploadRequest.swift; sourceTree = "<group>"; };
+		2F38F0CD3D6399780B8455649B06187A /* ConstraintLayoutGuide.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintLayoutGuide.swift; path = Sources/ConstraintLayoutGuide.swift; sourceTree = "<group>"; };
+		2FA78BEC9C76C7D83E7065CDE125E59D /* Pods-SmartThings.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SmartThings.modulemap"; sourceTree = "<group>"; };
+		2FBC229365FC437193453E43E8BE7553 /* Request.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Request.swift; path = Source/Core/Request.swift; sourceTree = "<group>"; };
+		30BEF4387363DEE9DBD2816BFE960F42 /* Keychain.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Keychain.swift; path = Lib/KeychainAccess/Keychain.swift; sourceTree = "<group>"; };
+		3168A6AA64E7048AD7541348CEC7012F /* ResourceBundle-GoogleMobileAdsResources-Google-Mobile-Ads-SDK-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-GoogleMobileAdsResources-Google-Mobile-Ads-SDK-Info.plist"; sourceTree = "<group>"; };
+		3216063EC68F1CE014802DE3B2C5BD57 /* ConstraintItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintItem.swift; path = Sources/ConstraintItem.swift; sourceTree = "<group>"; };
+		357D9ABA6209FCD8675C485A6A857B60 /* ConstraintOffsetTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintOffsetTarget.swift; path = Sources/ConstraintOffsetTarget.swift; sourceTree = "<group>"; };
+		3980F8624C9DA10E7DA58A2CF56AEA33 /* ParameterEncoding.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParameterEncoding.swift; path = Source/Core/ParameterEncoding.swift; sourceTree = "<group>"; };
+		3998091512768CD07733CB4F02B4BD9F /* Google-Mobile-Ads-SDK-GoogleMobileAdsResources */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "Google-Mobile-Ads-SDK-GoogleMobileAdsResources"; path = GoogleMobileAdsResources.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A54B32CC0D0EAB7CFAA09C5F35591E0 /* ConstraintMakerRelatable+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ConstraintMakerRelatable+Extensions.swift"; path = "Sources/ConstraintMakerRelatable+Extensions.swift"; sourceTree = "<group>"; };
+		3AF6AAC7FC219B11C683543FC222D0E4 /* URLConvertible+URLRequestConvertible.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLConvertible+URLRequestConvertible.swift"; path = "Source/Core/URLConvertible+URLRequestConvertible.swift"; sourceTree = "<group>"; };
+		3AFE633A9F3A12078925F2092AAAC0F8 /* SVIndefiniteAnimatedView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVIndefiniteAnimatedView.h; path = SVProgressHUD/SVIndefiniteAnimatedView.h; sourceTree = "<group>"; };
+		3D78A7FC94699265B39FDC1AB011C7CA /* Debugging.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Debugging.swift; path = Sources/Debugging.swift; sourceTree = "<group>"; };
+		3E67353062E74E0464EFE539C771E0D0 /* Alamofire-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Alamofire-umbrella.h"; sourceTree = "<group>"; };
+		3EED8306FFD84705FE76B7A268231CEE /* Google-Mobile-Ads-SDK-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Google-Mobile-Ads-SDK-umbrella.h"; sourceTree = "<group>"; };
+		420D698F143D06FC2490280B2DE043F5 /* Google-Mobile-Ads-SDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Google-Mobile-Ads-SDK.release.xcconfig"; sourceTree = "<group>"; };
+		42F4AE101F763A8F3A12D26C78278F60 /* Disk-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Disk-dummy.m"; sourceTree = "<group>"; };
+		439A7C50AC51E9248F0E3A14A7DBF43C /* Disk+[UIImage].swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Disk+[UIImage].swift"; path = "Sources/Disk+[UIImage].swift"; sourceTree = "<group>"; };
+		4B3B07DB6D52ECD2C6545FAD8A4E03F1 /* SVProgressHUD.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SVProgressHUD.debug.xcconfig; sourceTree = "<group>"; };
+		4C76C9B8F1C50E8C35BE2497CF656C47 /* Google-Mobile-Ads-SDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Google-Mobile-Ads-SDK.debug.xcconfig"; sourceTree = "<group>"; };
+		4CC44035542845A144B0B5062464EBE2 /* SVProgressHUD.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVProgressHUD.h; path = SVProgressHUD/SVProgressHUD.h; sourceTree = "<group>"; };
+		4CFE61FA606C2A9C6A3D60A20E82CF03 /* ConstraintDirectionalInsetTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintDirectionalInsetTarget.swift; path = Sources/ConstraintDirectionalInsetTarget.swift; sourceTree = "<group>"; };
+		4D42EABA6B90BEFC6D3D263CD12012E7 /* RedirectHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RedirectHandler.swift; path = Source/Features/RedirectHandler.swift; sourceTree = "<group>"; };
+		4FD260C3E5ACDC598F967EB36541CC59 /* Concurrency.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Concurrency.swift; path = Source/Features/Concurrency.swift; sourceTree = "<group>"; };
+		536D8945A5349C36E65554ED6DF8DDCB /* KeychainAccess.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = KeychainAccess.debug.xcconfig; sourceTree = "<group>"; };
+		54F63959D5B6DCAF299F9611FDDA9F70 /* SnapKit-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SnapKit-prefix.pch"; sourceTree = "<group>"; };
+		55FA070A03A70DFE61FF47FC411F2CCD /* Disk+Helpers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Disk+Helpers.swift"; path = "Sources/Disk+Helpers.swift"; sourceTree = "<group>"; };
+		5601B9FC8A055F6491271338864B1A95 /* SnapKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SnapKit.debug.xcconfig; sourceTree = "<group>"; };
+		5787D3569818B038DC7A3CD3E3294824 /* HTTPHeaders.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HTTPHeaders.swift; path = Source/Core/HTTPHeaders.swift; sourceTree = "<group>"; };
+		5A66CD89282DA313046A79D621165021 /* ConstraintMakerExtendable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerExtendable.swift; path = Sources/ConstraintMakerExtendable.swift; sourceTree = "<group>"; };
+		5D797E9A5C5782CE845840781FA1CC81 /* Alamofire */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = Alamofire; path = libAlamofire.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F73AFB4789611A2A471B430ADA40749 /* KeychainAccess.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = KeychainAccess.release.xcconfig; sourceTree = "<group>"; };
+		5FBC012412D4782AD4DC7C24506C0D50 /* OfflineRetrier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OfflineRetrier.swift; path = Source/Features/OfflineRetrier.swift; sourceTree = "<group>"; };
+		60ADADE5DEC867FB10425FD3E646C089 /* GoogleMobileAds.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = GoogleMobileAds.xcframework; path = Frameworks/GoogleMobileAdsFramework/GoogleMobileAds.xcframework; sourceTree = "<group>"; };
+		60D553D406E65C8C92E0358A93BEDCD4 /* Protected.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Protected.swift; path = Source/Core/Protected.swift; sourceTree = "<group>"; };
+		64C49B5231A30463B5C0C579DFE6D721 /* WebSocketRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WebSocketRequest.swift; path = Source/Core/WebSocketRequest.swift; sourceTree = "<group>"; };
+		64D2255CC5BF45BAA4BAC5B012375F38 /* ConstraintLayoutSupportDSL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintLayoutSupportDSL.swift; path = Sources/ConstraintLayoutSupportDSL.swift; sourceTree = "<group>"; };
+		64D504BCBAAFC217A8FD7F4593512285 /* KeychainAccess.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = KeychainAccess.modulemap; sourceTree = "<group>"; };
+		66938D6CF6DE79815A8E1B6D61D5486A /* Disk */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = Disk; path = libDisk.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A724BAB75010C2EA186D923240543DF /* Google-Mobile-Ads-SDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Google-Mobile-Ads-SDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		6AEAB05AA6246309E2E72437DE030A28 /* SVProgressAnimatedView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SVProgressAnimatedView.h; path = SVProgressHUD/SVProgressAnimatedView.h; sourceTree = "<group>"; };
+		6D3AA2DB6AB8FB86DBDCA6DA3D468A99 /* ConstraintView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintView.swift; path = Sources/ConstraintView.swift; sourceTree = "<group>"; };
+		6FA00B8904422A21B5C104422440A585 /* SessionDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SessionDelegate.swift; path = Source/Core/SessionDelegate.swift; sourceTree = "<group>"; };
+		71B69F714AE6327BCEC40834D1CAC6FE /* ConstraintMakerPrioritizable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerPrioritizable.swift; path = Sources/ConstraintMakerPrioritizable.swift; sourceTree = "<group>"; };
+		749292DF05A693604E89F82B1FA804CB /* ConstraintMakerFinalizable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerFinalizable.swift; path = Sources/ConstraintMakerFinalizable.swift; sourceTree = "<group>"; };
+		76F1FB7F2A66C9808FB6C3CEFFD538EE /* SVProgressHUD.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVProgressHUD.m; path = SVProgressHUD/SVProgressHUD.m; sourceTree = "<group>"; };
+		77711D33B3DB9857232BD16E7C0B4560 /* ServerTrustEvaluation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ServerTrustEvaluation.swift; path = Source/Features/ServerTrustEvaluation.swift; sourceTree = "<group>"; };
+		7976EB2D54B27A7FF9AA77725D295C3F /* Validation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Validation.swift; path = Source/Features/Validation.swift; sourceTree = "<group>"; };
+		79B59FDB576F21055A610E906081B718 /* Constraint.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Constraint.swift; path = Sources/Constraint.swift; sourceTree = "<group>"; };
+		7A5DFE4A3BF6EF4147FFF192EB7CF0A4 /* Disk+Data.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Disk+Data.swift"; path = "Sources/Disk+Data.swift"; sourceTree = "<group>"; };
+		7A9D7AD609597A644D57A9EF4C8240E3 /* Google-Mobile-Ads-SDK.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Google-Mobile-Ads-SDK.modulemap"; sourceTree = "<group>"; };
+		7BD67BEB1A84FF3A75032485DE07E185 /* ConstraintLayoutGuideDSL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintLayoutGuideDSL.swift; path = Sources/ConstraintLayoutGuideDSL.swift; sourceTree = "<group>"; };
+		7FC49520B1FA2A73C1257CC9998FB764 /* UILayoutSupport+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "UILayoutSupport+Extensions.swift"; path = "Sources/UILayoutSupport+Extensions.swift"; sourceTree = "<group>"; };
+		828529B90AD96B80F00A3BAC0DBA3B99 /* ConstraintInsets.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintInsets.swift; path = Sources/ConstraintInsets.swift; sourceTree = "<group>"; };
+		8422266901E41904CE6F03D0CAC0BD19 /* ResourceBundle-SnapKit_Privacy-SnapKit-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-SnapKit_Privacy-SnapKit-Info.plist"; sourceTree = "<group>"; };
+		855646C3A86EF34C2C5440C66CFC9635 /* LayoutConstraint.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LayoutConstraint.swift; path = Sources/LayoutConstraint.swift; sourceTree = "<group>"; };
+		860DA90460258E51E9A9258A34117691 /* ConstraintRelatableTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintRelatableTarget.swift; path = Sources/ConstraintRelatableTarget.swift; sourceTree = "<group>"; };
+		89B6B7A39E64C7541BD3716D9DA8BD08 /* Disk.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Disk.modulemap; sourceTree = "<group>"; };
+		8A377C18F92A8A511869ADA54B5652D2 /* GoogleUserMessagingPlatform-UserMessagingPlatformResources */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "GoogleUserMessagingPlatform-UserMessagingPlatformResources"; path = UserMessagingPlatformResources.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		8CCE7CA9388AE22EF26122B771267B47 /* Alamofire.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Alamofire.debug.xcconfig; sourceTree = "<group>"; };
+		9005EBA8DABD3127A6ED6E2EE0231FE0 /* Pods-SmartThings-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SmartThings-dummy.m"; sourceTree = "<group>"; };
+		910D6D162BA919BAD2C6226EC8340159 /* SVProgressHUD-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SVProgressHUD-prefix.pch"; sourceTree = "<group>"; };
+		960AC68E85DC240A224510A0C9E7DE8F /* LayoutConstraintItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LayoutConstraintItem.swift; path = Sources/LayoutConstraintItem.swift; sourceTree = "<group>"; };
+		979486118B3E90C08386079D57962701 /* SnapKit */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = SnapKit; path = libSnapKit.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		9820F968CC5B79871291683225E0EFA1 /* SVProgressHUD.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SVProgressHUD.release.xcconfig; sourceTree = "<group>"; };
+		983E55F3D206E6E58330726BAC59B97B /* CachedResponseHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CachedResponseHandler.swift; path = Source/Features/CachedResponseHandler.swift; sourceTree = "<group>"; };
+		98459BF991F564EB4ED97AB3427FA1CF /* SnapKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SnapKit.release.xcconfig; sourceTree = "<group>"; };
+		986890FA3722F7B2C422DFAE19E108ED /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "Frameworks/GoogleMobileAdsFramework/GoogleMobileAds.xcframework/ios-arm64/GoogleMobileAds.framework/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		9C6F545A65847AD1B1978B724B82D1B0 /* DataRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DataRequest.swift; path = Source/Core/DataRequest.swift; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9DE991457E6E14314DE5E5595C352FB5 /* URLEncodedFormEncoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = URLEncodedFormEncoder.swift; path = Source/Features/URLEncodedFormEncoder.swift; sourceTree = "<group>"; };
+		A295C26F4278A7FB22F2EA45AC934EBA /* Disk.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Disk.release.xcconfig; sourceTree = "<group>"; };
+		A2C8719D3CBBCCABE8CC4D2CEF4F05B7 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "Frameworks/Release/UserMessagingPlatform.xcframework/ios-arm64/UserMessagingPlatform.framework/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		A5A45AAC035677C78BCD883EF18B7867 /* ConstraintConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintConfig.swift; path = Sources/ConstraintConfig.swift; sourceTree = "<group>"; };
+		A5CD5D3188A38BBE966CF6D1F835D473 /* ConstraintAttributes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintAttributes.swift; path = Sources/ConstraintAttributes.swift; sourceTree = "<group>"; };
+		A887605C345BA2CC778946E81A1D69A9 /* SVIndefiniteAnimatedView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVIndefiniteAnimatedView.m; path = SVProgressHUD/SVIndefiniteAnimatedView.m; sourceTree = "<group>"; };
+		AAC30413F1E750856342A6C3E1D1505F /* OperationQueue+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "OperationQueue+Alamofire.swift"; path = "Source/Extensions/OperationQueue+Alamofire.swift"; sourceTree = "<group>"; };
+		ABF77BF232CF3E40ADB96A41A15FA6E4 /* Disk-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Disk-prefix.pch"; sourceTree = "<group>"; };
+		AC2F53CDFA19AD4D2636D148852C89AE /* Alamofire-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Alamofire-prefix.pch"; sourceTree = "<group>"; };
+		AD6AB0E3B085A718AF6335F59A2343EA /* ConstraintViewDSL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintViewDSL.swift; path = Sources/ConstraintViewDSL.swift; sourceTree = "<group>"; };
+		AE0ED4871CD5D4603C1D866CE409D2F0 /* UserMessagingPlatform.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = UserMessagingPlatform.xcframework; path = Frameworks/Release/UserMessagingPlatform.xcframework; sourceTree = "<group>"; };
+		AEE37566DE145DBE4ED235A16E3DCD4B /* ConstraintMakerRelatable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerRelatable.swift; path = Sources/ConstraintMakerRelatable.swift; sourceTree = "<group>"; };
+		AFD62346F347912F9984C4E3CC97B7C8 /* Typealiases.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Typealiases.swift; path = Sources/Typealiases.swift; sourceTree = "<group>"; };
+		B7627DC405CF6E081775D6688EC75711 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Sources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B7C4F7271FE2BAE1C31AE5D9AF7F9EA9 /* GoogleMobileAdsPlaceholder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GoogleMobileAdsPlaceholder.swift; path = Sources/GoogleMobileAdsPlaceholder.swift; sourceTree = "<group>"; };
+		B87A8C7EE59E059DD1620D8794360BCC /* SVProgressHUD.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = SVProgressHUD.bundle; path = SVProgressHUD/SVProgressHUD.bundle; sourceTree = "<group>"; };
+		B9577372A953014A02C2E9F0859B6F8E /* ConstraintMultiplierTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMultiplierTarget.swift; path = Sources/ConstraintMultiplierTarget.swift; sourceTree = "<group>"; };
+		B95EA5ADBFF385BA5DAF1A12B74CE352 /* ConstraintRelation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintRelation.swift; path = Sources/ConstraintRelation.swift; sourceTree = "<group>"; };
+		B9DCB5EC0B1CDADD221717CADDF62359 /* SnapKit-SnapKit_Privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "SnapKit-SnapKit_Privacy"; path = SnapKit_Privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF99D7F7D73B2DCCFD37ABB766224ABD /* Alamofire-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Alamofire-dummy.m"; sourceTree = "<group>"; };
+		C22443CD0677548EC09D122D569E17CF /* ConstraintMakerEditable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerEditable.swift; path = Sources/ConstraintMakerEditable.swift; sourceTree = "<group>"; };
+		C2DFA8F6427AB19E029D7713357084E3 /* Result+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Result+Alamofire.swift"; path = "Source/Extensions/Result+Alamofire.swift"; sourceTree = "<group>"; };
+		C332E4CCBBC521F4C27CDBE1B58C4195 /* DownloadRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DownloadRequest.swift; path = Source/Core/DownloadRequest.swift; sourceTree = "<group>"; };
+		C3D4EDFD2EB5FDF0BBA2502426F1DA80 /* SnapKit-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SnapKit-dummy.m"; sourceTree = "<group>"; };
+		C485B7C24DEFF77CF5DE5083C64E0DAE /* Pods-SmartThings-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SmartThings-acknowledgements.markdown"; sourceTree = "<group>"; };
+		C56EBF534B258E8AA7FCAA324B5CFAE1 /* Disk+InternalHelpers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Disk+InternalHelpers.swift"; path = "Sources/Disk+InternalHelpers.swift"; sourceTree = "<group>"; };
+		C5AF928CAFEE44EDC228B10F37329C59 /* Alamofire.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Alamofire.modulemap; sourceTree = "<group>"; };
+		C83FC3EC357105CFBAD45779A67EEBB1 /* HTTPMethod.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HTTPMethod.swift; path = Source/Core/HTTPMethod.swift; sourceTree = "<group>"; };
+		CA37041B149735291B539314EE493B51 /* ConstraintPriority.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintPriority.swift; path = Sources/ConstraintPriority.swift; sourceTree = "<group>"; };
+		CABDDD308F6E8D216BD494488A41DB60 /* ConstraintLayoutSupport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintLayoutSupport.swift; path = Sources/ConstraintLayoutSupport.swift; sourceTree = "<group>"; };
+		CADFC183254954A0143D0CD387668525 /* KeychainAccess-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "KeychainAccess-umbrella.h"; sourceTree = "<group>"; };
+		CCFE4A91BF2DE6273D44C107325F4E8A /* SVRadialGradientLayer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVRadialGradientLayer.m; path = SVProgressHUD/SVRadialGradientLayer.m; sourceTree = "<group>"; };
+		CDF986D701A026182C8A66122180D7B0 /* ConstraintDescription.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintDescription.swift; path = Sources/ConstraintDescription.swift; sourceTree = "<group>"; };
+		CE13D8C51ECAB144E96B5D77E03E5548 /* ConstraintLayoutGuide+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ConstraintLayoutGuide+Extensions.swift"; path = "Sources/ConstraintLayoutGuide+Extensions.swift"; sourceTree = "<group>"; };
+		CEABB7A7E54F55B671238759783CE470 /* GoogleUserMessagingPlatform-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "GoogleUserMessagingPlatform-xcframeworks.sh"; sourceTree = "<group>"; };
+		CFC95FFD82E8DC6B5E20FE492F9D7F15 /* EventMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EventMonitor.swift; path = Source/Features/EventMonitor.swift; sourceTree = "<group>"; };
+		CFDC947B03099A8F839DEC9ACDCF4A4D /* Pods-SmartThings-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SmartThings-resources.sh"; sourceTree = "<group>"; };
+		D0B22F7CF4A55430328558F45365B3F6 /* ParameterEncoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ParameterEncoder.swift; path = Source/Core/ParameterEncoder.swift; sourceTree = "<group>"; };
+		D1AB4934B1DBDEE6721F4276A80720D6 /* SVProgressAnimatedView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SVProgressAnimatedView.m; path = SVProgressHUD/SVProgressAnimatedView.m; sourceTree = "<group>"; };
+		D269B13470781464CA04C5A25C802E44 /* GoogleUserMessagingPlatform.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GoogleUserMessagingPlatform.debug.xcconfig; sourceTree = "<group>"; };
+		D2F32AF827B15FAD1A39224C91CAB191 /* StringEncoding+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "StringEncoding+Alamofire.swift"; path = "Source/Extensions/StringEncoding+Alamofire.swift"; sourceTree = "<group>"; };
+		D39106A826CFA47A0A1CD76AE622F89F /* DispatchQueue+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "DispatchQueue+Alamofire.swift"; path = "Source/Extensions/DispatchQueue+Alamofire.swift"; sourceTree = "<group>"; };
+		D602C8583ED2F3815901AC8CA392C86A /* SnapKit.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SnapKit.modulemap; sourceTree = "<group>"; };
+		D7DB7CE2102124C94B2172DBBE5DCAD1 /* Response.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Response.swift; path = Source/Core/Response.swift; sourceTree = "<group>"; };
+		D8BF509A889B251AAFCAFDAB7A5D0292 /* AFError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AFError.swift; path = Source/Core/AFError.swift; sourceTree = "<group>"; };
+		DACC262922C4EB9EAD6EB8828AADE46D /* Disk+[Data].swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Disk+[Data].swift"; path = "Sources/Disk+[Data].swift"; sourceTree = "<group>"; };
+		DC42156869386C244743CC8A9F3D9933 /* Combine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Combine.swift; path = Source/Features/Combine.swift; sourceTree = "<group>"; };
+		DDD97C13420863DB912A0B9153AAC366 /* Google-Mobile-Ads-SDK-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Google-Mobile-Ads-SDK-dummy.m"; sourceTree = "<group>"; };
+		DEEF5E4397EA690B3C58252E8F6FA95D /* URLSessionConfiguration+Alamofire.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URLSessionConfiguration+Alamofire.swift"; path = "Source/Extensions/URLSessionConfiguration+Alamofire.swift"; sourceTree = "<group>"; };
+		E13244F128125985E98A868BC000F1AF /* RequestInterceptor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestInterceptor.swift; path = Source/Features/RequestInterceptor.swift; sourceTree = "<group>"; };
+		E132F1AE380C4CD1C84B0BB809FD4DFE /* MultipartFormData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MultipartFormData.swift; path = Source/Features/MultipartFormData.swift; sourceTree = "<group>"; };
+		E5F01F0AB07503D8019B2FEB4B7612F2 /* MultipartUpload.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MultipartUpload.swift; path = Source/Features/MultipartUpload.swift; sourceTree = "<group>"; };
+		E600E6875CF3F7CB5C5B353D995E83F4 /* Pods-SmartThings.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SmartThings.debug.xcconfig"; sourceTree = "<group>"; };
+		E7C5ACE9C0F54BAD27E8117A328F4C3B /* Google-Mobile-Ads-SDK-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Google-Mobile-Ads-SDK-prefix.pch"; sourceTree = "<group>"; };
+		E8EE7F078656FABB8F6821D10FF994BB /* KeychainAccess */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = KeychainAccess; path = libKeychainAccess.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		E97D43C46A45EE515A4DA3AF94398441 /* SVProgressHUD */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = SVProgressHUD; path = libSVProgressHUD.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECC48F263907BA31FDC2DD8655539064 /* Disk+UIImage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Disk+UIImage.swift"; path = "Sources/Disk+UIImage.swift"; sourceTree = "<group>"; };
+		ED7872E902B000BAFA76A19E29C046B9 /* Pods-SmartThings-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SmartThings-umbrella.h"; sourceTree = "<group>"; };
+		EDB875C3ACF7838E280B65D7891217E5 /* AuthenticationInterceptor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AuthenticationInterceptor.swift; path = Source/Features/AuthenticationInterceptor.swift; sourceTree = "<group>"; };
+		EDBFB659412EE3AAEBF1CC252AAE9B2C /* KeychainAccess-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "KeychainAccess-dummy.m"; sourceTree = "<group>"; };
+		F16F073B0E22BC3FB52211BEA37C9176 /* Disk-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Disk-umbrella.h"; sourceTree = "<group>"; };
+		F2A45C6D1470A6E3FC082C29EE7A47AA /* ConstraintMaker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMaker.swift; path = Sources/ConstraintMaker.swift; sourceTree = "<group>"; };
+		F776C6CF8DE7A0221E07B3B5F06BD64F /* RequestTaskMap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RequestTaskMap.swift; path = Source/Core/RequestTaskMap.swift; sourceTree = "<group>"; };
+		F8ECCB3B4E33C0FDD00B394CC2C7EA2E /* Google-Mobile-Ads-SDK */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "Google-Mobile-Ads-SDK"; path = "libGoogle-Mobile-Ads-SDK.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FDD1CD82C99A0641908595EB36E546F9 /* Disk+Codable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Disk+Codable.swift"; path = "Sources/Disk+Codable.swift"; sourceTree = "<group>"; };
+		FF3623C27F6FDB87BA66B4423A1813A0 /* ConstraintConstantTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintConstantTarget.swift; path = Sources/ConstraintConstantTarget.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D79CA55E99591AA1BB241043A7CA258 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2934B3786EA41C4CFCCA98CE635959C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D7696AA47A198D828ED8B2FA0AA5B17 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		48B2836542BEE57EE156FB7878DA9239 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6BA4D1BE20C9C262A454FCDE87D758A6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DB6FBC86B9C24A69D7F6BF9F67AEC0B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A791A81BF300936ECA0F57F67A6C4207 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B355797943E64105B349445401651A87 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B837C9A02A023091822106FBD96E1B78 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB8028AFF535938571D86DA223AF2403 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FEBA34A7EC782A423E6D4D7B16FC3A72 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		026D22B1E0BA29272DE48A59090E4B3B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				60ADADE5DEC867FB10425FD3E646C089 /* GoogleMobileAds.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		18C879C347061C688FDCECA6A7312DE3 /* Google-Mobile-Ads-SDK */ = {
+			isa = PBXGroup;
+			children = (
+				B7C4F7271FE2BAE1C31AE5D9AF7F9EA9 /* GoogleMobileAdsPlaceholder.swift */,
+				026D22B1E0BA29272DE48A59090E4B3B /* Frameworks */,
+				A93A07BDAA7250AF78078E89DD780F2E /* Resources */,
+				EEC799DAD345956A9BF06758F3E64ACE /* Support Files */,
+			);
+			name = "Google-Mobile-Ads-SDK";
+			path = "Google-Mobile-Ads-SDK";
+			sourceTree = "<group>";
+		};
+		1FB6390925BC4A4588E2E29C9ACE4445 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				C5AF928CAFEE44EDC228B10F37329C59 /* Alamofire.modulemap */,
+				BF99D7F7D73B2DCCFD37ABB766224ABD /* Alamofire-dummy.m */,
+				AC2F53CDFA19AD4D2636D148852C89AE /* Alamofire-prefix.pch */,
+				3E67353062E74E0464EFE539C771E0D0 /* Alamofire-umbrella.h */,
+				8CCE7CA9388AE22EF26122B771267B47 /* Alamofire.debug.xcconfig */,
+				0981B82E100F581F5A4B235B32B442A8 /* Alamofire.release.xcconfig */,
+				1A36953B42A22A952F565B993BB1EB83 /* ResourceBundle-Alamofire-Alamofire-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/Alamofire";
+			sourceTree = "<group>";
+		};
+		270C4EA6AF0334B6C8DF183F3DB3405C /* KeychainAccess */ = {
+			isa = PBXGroup;
+			children = (
+				30BEF4387363DEE9DBD2816BFE960F42 /* Keychain.swift */,
+				D09C328C32C9D97E7C33CADA7C43E947 /* Support Files */,
+			);
+			name = KeychainAccess;
+			path = KeychainAccess;
+			sourceTree = "<group>";
+		};
+		27C527D0718E32E8897F7587DD64F16A /* Pods-SmartThings */ = {
+			isa = PBXGroup;
+			children = (
+				2FA78BEC9C76C7D83E7065CDE125E59D /* Pods-SmartThings.modulemap */,
+				C485B7C24DEFF77CF5DE5083C64E0DAE /* Pods-SmartThings-acknowledgements.markdown */,
+				1BC0AD2D3D354845F4672A7AFF60F109 /* Pods-SmartThings-acknowledgements.plist */,
+				9005EBA8DABD3127A6ED6E2EE0231FE0 /* Pods-SmartThings-dummy.m */,
+				CFDC947B03099A8F839DEC9ACDCF4A4D /* Pods-SmartThings-resources.sh */,
+				ED7872E902B000BAFA76A19E29C046B9 /* Pods-SmartThings-umbrella.h */,
+				E600E6875CF3F7CB5C5B353D995E83F4 /* Pods-SmartThings.debug.xcconfig */,
+				02A1471CB6C5EA90D3EE71A7EA7B06D3 /* Pods-SmartThings.release.xcconfig */,
+			);
+			name = "Pods-SmartThings";
+			path = "Target Support Files/Pods-SmartThings";
+			sourceTree = "<group>";
+		};
+		344A524BBB21283C6A0213DF8C3616A6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AE0ED4871CD5D4603C1D866CE409D2F0 /* UserMessagingPlatform.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		403CACDCEFE3FF0CB01FC661E5821C44 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				06DBDB096C1938EF40B9FF76769148F2 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		52C73B3B55C68F8E19DC1DA8594DAECB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				CD12AD3FE6B869E21313200476C28B90 /* Alamofire */,
+				6D41101D7A4FB47F95A50422EBAE6E68 /* Disk */,
+				18C879C347061C688FDCECA6A7312DE3 /* Google-Mobile-Ads-SDK */,
+				CE4AB8E553963937008F0EBC74486BDF /* GoogleUserMessagingPlatform */,
+				270C4EA6AF0334B6C8DF183F3DB3405C /* KeychainAccess */,
+				B01C9C8094A628D343ECAC59BF0F876C /* SnapKit */,
+				E6FBC7B08B2F2019B8357432E734A82C /* SVProgressHUD */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		582B8FB9A24B1C096FB4992A7BCC877C /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				CEABB7A7E54F55B671238759783CE470 /* GoogleUserMessagingPlatform-xcframeworks.sh */,
+				D269B13470781464CA04C5A25C802E44 /* GoogleUserMessagingPlatform.debug.xcconfig */,
+				1F644A589882CE240642E0A0B1EF5DED /* GoogleUserMessagingPlatform.release.xcconfig */,
+				0357935BD44F7B1B29F2D8487BF0DAD8 /* ResourceBundle-UserMessagingPlatformResources-GoogleUserMessagingPlatform-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/GoogleUserMessagingPlatform";
+			sourceTree = "<group>";
+		};
+		606AC1EEBF8CD3B0D74624FAB64ED48C /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				1227D190DB0CE3DE1372C124D5F9DE4A /* SVProgressHUD-dummy.m */,
+				910D6D162BA919BAD2C6226EC8340159 /* SVProgressHUD-prefix.pch */,
+				4B3B07DB6D52ECD2C6545FAD8A4E03F1 /* SVProgressHUD.debug.xcconfig */,
+				9820F968CC5B79871291683225E0EFA1 /* SVProgressHUD.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/SVProgressHUD";
+			sourceTree = "<group>";
+		};
+		6A799D92C4CE49693D74D69BFA457F19 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B7627DC405CF6E081775D6688EC75711 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		6D41101D7A4FB47F95A50422EBAE6E68 /* Disk */ = {
+			isa = PBXGroup;
+			children = (
+				1F46B6DC0F0D225657563242D0F5EEFD /* Disk.h */,
+				2017827EC53BA3E391F848FA825B98CD /* Disk.swift */,
+				DACC262922C4EB9EAD6EB8828AADE46D /* Disk+[Data].swift */,
+				439A7C50AC51E9248F0E3A14A7DBF43C /* Disk+[UIImage].swift */,
+				FDD1CD82C99A0641908595EB36E546F9 /* Disk+Codable.swift */,
+				7A5DFE4A3BF6EF4147FFF192EB7CF0A4 /* Disk+Data.swift */,
+				1232CF61CF25B9803D7A8FCC787BF8E8 /* Disk+Errors.swift */,
+				55FA070A03A70DFE61FF47FC411F2CCD /* Disk+Helpers.swift */,
+				C56EBF534B258E8AA7FCAA324B5CFAE1 /* Disk+InternalHelpers.swift */,
+				ECC48F263907BA31FDC2DD8655539064 /* Disk+UIImage.swift */,
+				2A77E93A41DE1F68E5E3F1AB14C8DBF2 /* Disk+VolumeInformation.swift */,
+				8D1E3CD00A7D06EA5DEDB01736B2137A /* Support Files */,
+			);
+			name = Disk;
+			path = Disk;
+			sourceTree = "<group>";
+		};
+		7F0ECDD90D385CE567F75CB6F19CFEF1 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				3AFE633A9F3A12078925F2092AAAC0F8 /* SVIndefiniteAnimatedView.h */,
+				A887605C345BA2CC778946E81A1D69A9 /* SVIndefiniteAnimatedView.m */,
+				6AEAB05AA6246309E2E72437DE030A28 /* SVProgressAnimatedView.h */,
+				D1AB4934B1DBDEE6721F4276A80720D6 /* SVProgressAnimatedView.m */,
+				4CC44035542845A144B0B5062464EBE2 /* SVProgressHUD.h */,
+				76F1FB7F2A66C9808FB6C3CEFFD538EE /* SVProgressHUD.m */,
+				1D4225A656AE642656904FBA07CB6421 /* SVRadialGradientLayer.h */,
+				CCFE4A91BF2DE6273D44C107325F4E8A /* SVRadialGradientLayer.m */,
+				AE8D98992BB7E8EA2559D48734C0E5AF /* Resources */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		8D1E3CD00A7D06EA5DEDB01736B2137A /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				89B6B7A39E64C7541BD3716D9DA8BD08 /* Disk.modulemap */,
+				42F4AE101F763A8F3A12D26C78278F60 /* Disk-dummy.m */,
+				ABF77BF232CF3E40ADB96A41A15FA6E4 /* Disk-prefix.pch */,
+				F16F073B0E22BC3FB52211BEA37C9176 /* Disk-umbrella.h */,
+				09348B5029B403B732F29DB9C7FD283D /* Disk.debug.xcconfig */,
+				A295C26F4278A7FB22F2EA45AC934EBA /* Disk.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/Disk";
+			sourceTree = "<group>";
+		};
+		A93A07BDAA7250AF78078E89DD780F2E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				986890FA3722F7B2C422DFAE19E108ED /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		AE8D98992BB7E8EA2559D48734C0E5AF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0BB1D93CFDA33E213F25104F515D82A1 /* PrivacyInfo.xcprivacy */,
+				B87A8C7EE59E059DD1620D8794360BCC /* SVProgressHUD.bundle */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		B01C9C8094A628D343ECAC59BF0F876C /* SnapKit */ = {
+			isa = PBXGroup;
+			children = (
+				79B59FDB576F21055A610E906081B718 /* Constraint.swift */,
+				A5CD5D3188A38BBE966CF6D1F835D473 /* ConstraintAttributes.swift */,
+				A5A45AAC035677C78BCD883EF18B7867 /* ConstraintConfig.swift */,
+				FF3623C27F6FDB87BA66B4423A1813A0 /* ConstraintConstantTarget.swift */,
+				CDF986D701A026182C8A66122180D7B0 /* ConstraintDescription.swift */,
+				06C04BF51019C1E16CBDB0661F7B113C /* ConstraintDirectionalInsets.swift */,
+				4CFE61FA606C2A9C6A3D60A20E82CF03 /* ConstraintDirectionalInsetTarget.swift */,
+				019C47E605028EEA3B357F5A659A8B55 /* ConstraintDSL.swift */,
+				828529B90AD96B80F00A3BAC0DBA3B99 /* ConstraintInsets.swift */,
+				2BF749BAA274AF3697FE504081644841 /* ConstraintInsetTarget.swift */,
+				3216063EC68F1CE014802DE3B2C5BD57 /* ConstraintItem.swift */,
+				2F38F0CD3D6399780B8455649B06187A /* ConstraintLayoutGuide.swift */,
+				CE13D8C51ECAB144E96B5D77E03E5548 /* ConstraintLayoutGuide+Extensions.swift */,
+				7BD67BEB1A84FF3A75032485DE07E185 /* ConstraintLayoutGuideDSL.swift */,
+				CABDDD308F6E8D216BD494488A41DB60 /* ConstraintLayoutSupport.swift */,
+				64D2255CC5BF45BAA4BAC5B012375F38 /* ConstraintLayoutSupportDSL.swift */,
+				F2A45C6D1470A6E3FC082C29EE7A47AA /* ConstraintMaker.swift */,
+				C22443CD0677548EC09D122D569E17CF /* ConstraintMakerEditable.swift */,
+				5A66CD89282DA313046A79D621165021 /* ConstraintMakerExtendable.swift */,
+				749292DF05A693604E89F82B1FA804CB /* ConstraintMakerFinalizable.swift */,
+				71B69F714AE6327BCEC40834D1CAC6FE /* ConstraintMakerPrioritizable.swift */,
+				AEE37566DE145DBE4ED235A16E3DCD4B /* ConstraintMakerRelatable.swift */,
+				3A54B32CC0D0EAB7CFAA09C5F35591E0 /* ConstraintMakerRelatable+Extensions.swift */,
+				B9577372A953014A02C2E9F0859B6F8E /* ConstraintMultiplierTarget.swift */,
+				357D9ABA6209FCD8675C485A6A857B60 /* ConstraintOffsetTarget.swift */,
+				CA37041B149735291B539314EE493B51 /* ConstraintPriority.swift */,
+				25EFB0BC4D7ADE5438A73819E8DBF079 /* ConstraintPriorityTarget.swift */,
+				860DA90460258E51E9A9258A34117691 /* ConstraintRelatableTarget.swift */,
+				B95EA5ADBFF385BA5DAF1A12B74CE352 /* ConstraintRelation.swift */,
+				6D3AA2DB6AB8FB86DBDCA6DA3D468A99 /* ConstraintView.swift */,
+				06CA54E601AC6E7BB81F2E1546D3FC2D /* ConstraintView+Extensions.swift */,
+				AD6AB0E3B085A718AF6335F59A2343EA /* ConstraintViewDSL.swift */,
+				3D78A7FC94699265B39FDC1AB011C7CA /* Debugging.swift */,
+				855646C3A86EF34C2C5440C66CFC9635 /* LayoutConstraint.swift */,
+				960AC68E85DC240A224510A0C9E7DE8F /* LayoutConstraintItem.swift */,
+				AFD62346F347912F9984C4E3CC97B7C8 /* Typealiases.swift */,
+				7FC49520B1FA2A73C1257CC9998FB764 /* UILayoutSupport+Extensions.swift */,
+				6A799D92C4CE49693D74D69BFA457F19 /* Resources */,
+				C4A3CD983FFE92EF9FBFA0054B0D3B8F /* Support Files */,
+			);
+			name = SnapKit;
+			path = SnapKit;
+			sourceTree = "<group>";
+		};
+		B2A93AE7901C57793D52F173AB728425 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A2C8719D3CBBCCABE8CC4D2CEF4F05B7 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		C4A3CD983FFE92EF9FBFA0054B0D3B8F /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				8422266901E41904CE6F03D0CAC0BD19 /* ResourceBundle-SnapKit_Privacy-SnapKit-Info.plist */,
+				D602C8583ED2F3815901AC8CA392C86A /* SnapKit.modulemap */,
+				C3D4EDFD2EB5FDF0BBA2502426F1DA80 /* SnapKit-dummy.m */,
+				54F63959D5B6DCAF299F9611FDDA9F70 /* SnapKit-prefix.pch */,
+				2C40C7FA3EAE11BCE931B7BC45F434CF /* SnapKit-umbrella.h */,
+				5601B9FC8A055F6491271338864B1A95 /* SnapKit.debug.xcconfig */,
+				98459BF991F564EB4ED97AB3427FA1CF /* SnapKit.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/SnapKit";
+			sourceTree = "<group>";
+		};
+		CD12AD3FE6B869E21313200476C28B90 /* Alamofire */ = {
+			isa = PBXGroup;
+			children = (
+				D8BF509A889B251AAFCAFDAB7A5D0292 /* AFError.swift */,
+				16CE1233855B53BC0C0C54AEFE3BE9A4 /* Alamofire.swift */,
+				0D5D959956F28543CA5FDC79FBF6FD28 /* AlamofireExtended.swift */,
+				EDB875C3ACF7838E280B65D7891217E5 /* AuthenticationInterceptor.swift */,
+				983E55F3D206E6E58330726BAC59B97B /* CachedResponseHandler.swift */,
+				DC42156869386C244743CC8A9F3D9933 /* Combine.swift */,
+				4FD260C3E5ACDC598F967EB36541CC59 /* Concurrency.swift */,
+				9C6F545A65847AD1B1978B724B82D1B0 /* DataRequest.swift */,
+				1C92C31FB4342095EAEB4902B077AD00 /* DataStreamRequest.swift */,
+				D39106A826CFA47A0A1CD76AE622F89F /* DispatchQueue+Alamofire.swift */,
+				C332E4CCBBC521F4C27CDBE1B58C4195 /* DownloadRequest.swift */,
+				CFC95FFD82E8DC6B5E20FE492F9D7F15 /* EventMonitor.swift */,
+				5787D3569818B038DC7A3CD3E3294824 /* HTTPHeaders.swift */,
+				C83FC3EC357105CFBAD45779A67EEBB1 /* HTTPMethod.swift */,
+				E132F1AE380C4CD1C84B0BB809FD4DFE /* MultipartFormData.swift */,
+				E5F01F0AB07503D8019B2FEB4B7612F2 /* MultipartUpload.swift */,
+				2CBB339D8E967FDFC2CA120FD70B2DA1 /* NetworkReachabilityManager.swift */,
+				2E75DDB899F574707D4B1BF675AB7D5C /* Notifications.swift */,
+				5FBC012412D4782AD4DC7C24506C0D50 /* OfflineRetrier.swift */,
+				AAC30413F1E750856342A6C3E1D1505F /* OperationQueue+Alamofire.swift */,
+				D0B22F7CF4A55430328558F45365B3F6 /* ParameterEncoder.swift */,
+				3980F8624C9DA10E7DA58A2CF56AEA33 /* ParameterEncoding.swift */,
+				60D553D406E65C8C92E0358A93BEDCD4 /* Protected.swift */,
+				4D42EABA6B90BEFC6D3D263CD12012E7 /* RedirectHandler.swift */,
+				2FBC229365FC437193453E43E8BE7553 /* Request.swift */,
+				2CD92A1C264D2A5E025D3B41DB6169FB /* RequestCompression.swift */,
+				E13244F128125985E98A868BC000F1AF /* RequestInterceptor.swift */,
+				F776C6CF8DE7A0221E07B3B5F06BD64F /* RequestTaskMap.swift */,
+				D7DB7CE2102124C94B2172DBBE5DCAD1 /* Response.swift */,
+				02E1375BF5A796249377278210DC7812 /* ResponseSerialization.swift */,
+				C2DFA8F6427AB19E029D7713357084E3 /* Result+Alamofire.swift */,
+				2316D4C18EE9DC550C771827629C2AFA /* RetryPolicy.swift */,
+				77711D33B3DB9857232BD16E7C0B4560 /* ServerTrustEvaluation.swift */,
+				11B9EA7A8F73B262565E157E1AA30D79 /* Session.swift */,
+				6FA00B8904422A21B5C104422440A585 /* SessionDelegate.swift */,
+				D2F32AF827B15FAD1A39224C91CAB191 /* StringEncoding+Alamofire.swift */,
+				2F1762619B33BE4819C973B28BFF7043 /* UploadRequest.swift */,
+				3AF6AAC7FC219B11C683543FC222D0E4 /* URLConvertible+URLRequestConvertible.swift */,
+				9DE991457E6E14314DE5E5595C352FB5 /* URLEncodedFormEncoder.swift */,
+				21E49F72EAB2D7FA0EBF9C82454E9FB3 /* URLRequest+Alamofire.swift */,
+				DEEF5E4397EA690B3C58252E8F6FA95D /* URLSessionConfiguration+Alamofire.swift */,
+				7976EB2D54B27A7FF9AA77725D295C3F /* Validation.swift */,
+				64C49B5231A30463B5C0C579DFE6D721 /* WebSocketRequest.swift */,
+				403CACDCEFE3FF0CB01FC661E5821C44 /* Resources */,
+				1FB6390925BC4A4588E2E29C9ACE4445 /* Support Files */,
+			);
+			name = Alamofire;
+			path = Alamofire;
+			sourceTree = "<group>";
+		};
+		CE4AB8E553963937008F0EBC74486BDF /* GoogleUserMessagingPlatform */ = {
+			isa = PBXGroup;
+			children = (
+				344A524BBB21283C6A0213DF8C3616A6 /* Frameworks */,
+				B2A93AE7901C57793D52F173AB728425 /* Resources */,
+				582B8FB9A24B1C096FB4992A7BCC877C /* Support Files */,
+			);
+			name = GoogleUserMessagingPlatform;
+			path = GoogleUserMessagingPlatform;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D89477F20FB1DE18A04690586D7808C4 /* Frameworks */,
+				52C73B3B55C68F8E19DC1DA8594DAECB /* Pods */,
+				D7E70F5700C20BD7F265499DBC1C5B1D /* Products */,
+				F72E71C841720DA66A659CDDB8379D6C /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D09C328C32C9D97E7C33CADA7C43E947 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				64D504BCBAAFC217A8FD7F4593512285 /* KeychainAccess.modulemap */,
+				EDBFB659412EE3AAEBF1CC252AAE9B2C /* KeychainAccess-dummy.m */,
+				133CE49DDF4A5DC6CF7ED7D4B6124CE5 /* KeychainAccess-prefix.pch */,
+				CADFC183254954A0143D0CD387668525 /* KeychainAccess-umbrella.h */,
+				536D8945A5349C36E65554ED6DF8DDCB /* KeychainAccess.debug.xcconfig */,
+				5F73AFB4789611A2A471B430ADA40749 /* KeychainAccess.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/KeychainAccess";
+			sourceTree = "<group>";
+		};
+		D7E70F5700C20BD7F265499DBC1C5B1D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5D797E9A5C5782CE845840781FA1CC81 /* Alamofire */,
+				085DBCE7DD98588B2ED103B1C1F36026 /* Alamofire-Alamofire */,
+				66938D6CF6DE79815A8E1B6D61D5486A /* Disk */,
+				F8ECCB3B4E33C0FDD00B394CC2C7EA2E /* Google-Mobile-Ads-SDK */,
+				3998091512768CD07733CB4F02B4BD9F /* Google-Mobile-Ads-SDK-GoogleMobileAdsResources */,
+				8A377C18F92A8A511869ADA54B5652D2 /* GoogleUserMessagingPlatform-UserMessagingPlatformResources */,
+				E8EE7F078656FABB8F6821D10FF994BB /* KeychainAccess */,
+				1238D877E2F9092FB31D3581A48FB0CE /* Pods-SmartThings */,
+				979486118B3E90C08386079D57962701 /* SnapKit */,
+				B9DCB5EC0B1CDADD221717CADDF62359 /* SnapKit-SnapKit_Privacy */,
+				E97D43C46A45EE515A4DA3AF94398441 /* SVProgressHUD */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D89477F20FB1DE18A04690586D7808C4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E6FBC7B08B2F2019B8357432E734A82C /* SVProgressHUD */ = {
+			isa = PBXGroup;
+			children = (
+				7F0ECDD90D385CE567F75CB6F19CFEF1 /* Core */,
+				606AC1EEBF8CD3B0D74624FAB64ED48C /* Support Files */,
+			);
+			name = SVProgressHUD;
+			path = SVProgressHUD;
+			sourceTree = "<group>";
+		};
+		EEC799DAD345956A9BF06758F3E64ACE /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				7A9D7AD609597A644D57A9EF4C8240E3 /* Google-Mobile-Ads-SDK.modulemap */,
+				DDD97C13420863DB912A0B9153AAC366 /* Google-Mobile-Ads-SDK-dummy.m */,
+				E7C5ACE9C0F54BAD27E8117A328F4C3B /* Google-Mobile-Ads-SDK-prefix.pch */,
+				3EED8306FFD84705FE76B7A268231CEE /* Google-Mobile-Ads-SDK-umbrella.h */,
+				6A724BAB75010C2EA186D923240543DF /* Google-Mobile-Ads-SDK-xcframeworks.sh */,
+				4C76C9B8F1C50E8C35BE2497CF656C47 /* Google-Mobile-Ads-SDK.debug.xcconfig */,
+				420D698F143D06FC2490280B2DE043F5 /* Google-Mobile-Ads-SDK.release.xcconfig */,
+				3168A6AA64E7048AD7541348CEC7012F /* ResourceBundle-GoogleMobileAdsResources-Google-Mobile-Ads-SDK-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/Google-Mobile-Ads-SDK";
+			sourceTree = "<group>";
+		};
+		F72E71C841720DA66A659CDDB8379D6C /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				27C527D0718E32E8897F7587DD64F16A /* Pods-SmartThings */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		056C96DD4F8798C7F5235CF3B0A2E64B /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				754128BB9C3B4A0DBF6B060204C2B8DD /* Pods-SmartThings-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		324B8CA9432319E7EF67FBADCA070BAA /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3C29FE3EC6064D637F2E4054E5C1E92 /* Google-Mobile-Ads-SDK-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3BC9638C7DEA971224B2890ED4506A7F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02B77E123A1E87AB29A91300E929E03C /* SVIndefiniteAnimatedView.h in Headers */,
+				A929AFBBFBC5FE8DA06BF4C63FC2BD22 /* SVProgressAnimatedView.h in Headers */,
+				F5C20D3DBE10D0CBDBDE571A4E4D8D11 /* SVProgressHUD.h in Headers */,
+				B6788349594F49503001BDEF1A2C6868 /* SVRadialGradientLayer.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		767FB282BF2198A13548A113F870B535 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0365154073DC574710DD56B29CA6A9E0 /* KeychainAccess-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A010605E4969342B450CFA31CDA98D2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0DAFF6AA3980FD7F8547FB574F83B037 /* SnapKit-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA728F2A27AED67DF9C72C29C0046CA5 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0A629AC993C101649E27B19188FFDEB /* Disk.h in Headers */,
+				571F49030CEC9F225AECC224F5A02CCC /* Disk-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EB0008AB08FD71C971385A88F44461ED /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCB19884E0C17EEFB5AB7725A69F30C9 /* Alamofire-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		19622742EBA51E823D6DAE3F8CDBFAD4 /* SnapKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4AB31D1165F184F0E8600AC91CC181CE /* Build configuration list for PBXNativeTarget "SnapKit" */;
+			buildPhases = (
+				9A010605E4969342B450CFA31CDA98D2 /* Headers */,
+				BC792CAB4D6F4EAEC9B95C3AE5DE38B1 /* Sources */,
+				1D79CA55E99591AA1BB241043A7CA258 /* Frameworks */,
+				81A7852CA39630117D288801972030A3 /* Copy generated compatibility header */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A9DB5F23713E27979747C60E523B01DF /* PBXTargetDependency */,
+			);
+			name = SnapKit;
+			productName = SnapKit;
+			productReference = 979486118B3E90C08386079D57962701 /* SnapKit */;
+			productType = "com.apple.product-type.library.static";
+		};
+		1C8D67D8B72D6BA42CCEDB648537A340 /* SVProgressHUD */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6227E59F348F5EF643043775D84814C /* Build configuration list for PBXNativeTarget "SVProgressHUD" */;
+			buildPhases = (
+				3BC9638C7DEA971224B2890ED4506A7F /* Headers */,
+				3D9754025AE15D104C458BBD059F9B1A /* Sources */,
+				A791A81BF300936ECA0F57F67A6C4207 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SVProgressHUD;
+			productName = SVProgressHUD;
+			productReference = E97D43C46A45EE515A4DA3AF94398441 /* SVProgressHUD */;
+			productType = "com.apple.product-type.library.static";
+		};
+		36FD0958A0EC4A0FCF599E9B22719B03 /* Google-Mobile-Ads-SDK-GoogleMobileAdsResources */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9CE33E94F60421DDF0EA7C1F9BD5263C /* Build configuration list for PBXNativeTarget "Google-Mobile-Ads-SDK-GoogleMobileAdsResources" */;
+			buildPhases = (
+				0526174DF2821DCDDC79C608D7EA2BD0 /* Sources */,
+				6BA4D1BE20C9C262A454FCDE87D758A6 /* Frameworks */,
+				EA03DCE9397C47D7DC112128957A89A2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Google-Mobile-Ads-SDK-GoogleMobileAdsResources";
+			productName = GoogleMobileAdsResources;
+			productReference = 3998091512768CD07733CB4F02B4BD9F /* Google-Mobile-Ads-SDK-GoogleMobileAdsResources */;
+			productType = "com.apple.product-type.bundle";
+		};
+		615C831BCE925ED486B225B87E44926D /* KeychainAccess */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 185EE6983697C08B73EE5F2672664356 /* Build configuration list for PBXNativeTarget "KeychainAccess" */;
+			buildPhases = (
+				767FB282BF2198A13548A113F870B535 /* Headers */,
+				90F02B0327982DF010D5480CF4E8DF92 /* Sources */,
+				B355797943E64105B349445401651A87 /* Frameworks */,
+				F191739643516A8C40654DD77619B1F8 /* Copy generated compatibility header */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KeychainAccess;
+			productName = KeychainAccess;
+			productReference = E8EE7F078656FABB8F6821D10FF994BB /* KeychainAccess */;
+			productType = "com.apple.product-type.library.static";
+		};
+		63A7C675C13F87669AF56006D943998B /* GoogleUserMessagingPlatform-UserMessagingPlatformResources */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6292CA5759F271E0F0271813C6E2CEE6 /* Build configuration list for PBXNativeTarget "GoogleUserMessagingPlatform-UserMessagingPlatformResources" */;
+			buildPhases = (
+				619341EB2808D707FE048BC10FF11BE1 /* Sources */,
+				7DB6FBC86B9C24A69D7F6BF9F67AEC0B /* Frameworks */,
+				19E80E49523C7057F795321586205817 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "GoogleUserMessagingPlatform-UserMessagingPlatformResources";
+			productName = UserMessagingPlatformResources;
+			productReference = 8A377C18F92A8A511869ADA54B5652D2 /* GoogleUserMessagingPlatform-UserMessagingPlatformResources */;
+			productType = "com.apple.product-type.bundle";
+		};
+		8A8DB685241263AFDF5E6B20FE67B93A /* SnapKit-SnapKit_Privacy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1620CF9A2E0CB7A6930833A09FACB217 /* Build configuration list for PBXNativeTarget "SnapKit-SnapKit_Privacy" */;
+			buildPhases = (
+				54C58890E437C9DE930E4BB0A349EF7D /* Sources */,
+				FB8028AFF535938571D86DA223AF2403 /* Frameworks */,
+				6CA83E5A8E66ACE5A9802EDD2E0C4377 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SnapKit-SnapKit_Privacy";
+			productName = SnapKit_Privacy;
+			productReference = B9DCB5EC0B1CDADD221717CADDF62359 /* SnapKit-SnapKit_Privacy */;
+			productType = "com.apple.product-type.bundle";
+		};
+		914C00A85014D51C5BD9DC8C6E07C79F /* Disk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B79BE55D877726679B3CD9126ACE3205 /* Build configuration list for PBXNativeTarget "Disk" */;
+			buildPhases = (
+				CA728F2A27AED67DF9C72C29C0046CA5 /* Headers */,
+				55FFB01A96B271031F96EDAD354AAD9D /* Sources */,
+				FEBA34A7EC782A423E6D4D7B16FC3A72 /* Frameworks */,
+				D2DE458DBEA32B4F396BAD87763CC683 /* Copy generated compatibility header */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Disk;
+			productName = Disk;
+			productReference = 66938D6CF6DE79815A8E1B6D61D5486A /* Disk */;
+			productType = "com.apple.product-type.library.static";
+		};
+		976126A1CE06DC6E162563800E1BDF14 /* Alamofire-Alamofire */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4FE5F6080C4E33E6C866866CE2EFEADF /* Build configuration list for PBXNativeTarget "Alamofire-Alamofire" */;
+			buildPhases = (
+				DFDC1FFD1BF41FAAA81016086A2A43A3 /* Sources */,
+				B837C9A02A023091822106FBD96E1B78 /* Frameworks */,
+				69B938C31B2E6A7F074309FAEF354383 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Alamofire-Alamofire";
+			productName = Alamofire;
+			productReference = 085DBCE7DD98588B2ED103B1C1F36026 /* Alamofire-Alamofire */;
+			productType = "com.apple.product-type.bundle";
+		};
+		B78E5B1B99158D57ECA8EA3203ACB6B1 /* Pods-SmartThings */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C494AC405DABA3CDC1A20B0098C907C /* Build configuration list for PBXNativeTarget "Pods-SmartThings" */;
+			buildPhases = (
+				056C96DD4F8798C7F5235CF3B0A2E64B /* Headers */,
+				B62497626CC21A01325253692076C1E9 /* Sources */,
+				2934B3786EA41C4CFCCA98CE635959C8 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				39FD9FBC5E4FA6F7E96D3D8470F734E1 /* PBXTargetDependency */,
+				D3890248C9CA4C1BEEDD68D13EA58735 /* PBXTargetDependency */,
+				7E6350F76B57E2616321D302BEE1B2DD /* PBXTargetDependency */,
+				A6BB830001E8ABC32996946AC6FA5FD3 /* PBXTargetDependency */,
+				C4B7F209EE1D21D663DA9437C00A0EE0 /* PBXTargetDependency */,
+				7D1B907ABD98D5C3BB9DE3A6590E1DAD /* PBXTargetDependency */,
+				D7FF93BB5180458FC58C0BD1B0730807 /* PBXTargetDependency */,
+			);
+			name = "Pods-SmartThings";
+			productName = "Pods-SmartThings";
+			productReference = 1238D877E2F9092FB31D3581A48FB0CE /* Pods-SmartThings */;
+			productType = "com.apple.product-type.library.static";
+		};
+		EAAA1AD3A8A1B59AB91319EE40752C6D /* Alamofire */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A5955144B612BA925768F1F32498EA7 /* Build configuration list for PBXNativeTarget "Alamofire" */;
+			buildPhases = (
+				EB0008AB08FD71C971385A88F44461ED /* Headers */,
+				2D7A8DEE0D8CB5F0ECDF9B170A05D117 /* Sources */,
+				3D7696AA47A198D828ED8B2FA0AA5B17 /* Frameworks */,
+				EA5CB3C961F902835E8B0C411B204015 /* Copy generated compatibility header */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				554A026B6FAAA3998F0326DFB6BD0B88 /* PBXTargetDependency */,
+			);
+			name = Alamofire;
+			productName = Alamofire;
+			productReference = 5D797E9A5C5782CE845840781FA1CC81 /* Alamofire */;
+			productType = "com.apple.product-type.library.static";
+		};
+		FEA3B3A570634836C0457F3D7CEF1699 /* Google-Mobile-Ads-SDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0156FB7CCC149A417F0003AE9B6FE0CA /* Build configuration list for PBXNativeTarget "Google-Mobile-Ads-SDK" */;
+			buildPhases = (
+				324B8CA9432319E7EF67FBADCA070BAA /* Headers */,
+				F4CCD70526D94A7E0AC7DCA7B2DC2868 /* [CP] Copy XCFrameworks */,
+				A38AA41AC07F86F361A04A51834676FD /* Sources */,
+				48B2836542BEE57EE156FB7878DA9239 /* Frameworks */,
+				66A327D6531F5F426DC053E16820F61D /* Copy generated compatibility header */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0C4817684DF85DF29A9605533CEE6526 /* PBXTargetDependency */,
+				4504FB96E19006C222F524737D468D72 /* PBXTargetDependency */,
+			);
+			name = "Google-Mobile-Ads-SDK";
+			productName = "Google-Mobile-Ads-SDK";
+			productReference = F8ECCB3B4E33C0FDD00B394CC2C7EA2E /* Google-Mobile-Ads-SDK */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D7E70F5700C20BD7F265499DBC1C5B1D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EAAA1AD3A8A1B59AB91319EE40752C6D /* Alamofire */,
+				976126A1CE06DC6E162563800E1BDF14 /* Alamofire-Alamofire */,
+				914C00A85014D51C5BD9DC8C6E07C79F /* Disk */,
+				FEA3B3A570634836C0457F3D7CEF1699 /* Google-Mobile-Ads-SDK */,
+				36FD0958A0EC4A0FCF599E9B22719B03 /* Google-Mobile-Ads-SDK-GoogleMobileAdsResources */,
+				458B188365A307B3C128ABF524D1A3E3 /* GoogleUserMessagingPlatform */,
+				63A7C675C13F87669AF56006D943998B /* GoogleUserMessagingPlatform-UserMessagingPlatformResources */,
+				615C831BCE925ED486B225B87E44926D /* KeychainAccess */,
+				B78E5B1B99158D57ECA8EA3203ACB6B1 /* Pods-SmartThings */,
+				19622742EBA51E823D6DAE3F8CDBFAD4 /* SnapKit */,
+				8A8DB685241263AFDF5E6B20FE67B93A /* SnapKit-SnapKit_Privacy */,
+				1C8D67D8B72D6BA42CCEDB648537A340 /* SVProgressHUD */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		19E80E49523C7057F795321586205817 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				712FAD7E9E1022FE6DEAA5809094C820 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69B938C31B2E6A7F074309FAEF354383 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10785689A8EF053D1B03CF5491EFFEB8 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6CA83E5A8E66ACE5A9802EDD2E0C4377 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				347EE32B9F8C36E063A980A873F5E00D /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA03DCE9397C47D7DC112128957A89A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A27458AB51757C3F1A040EED82249F5 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1CD03B4C28D4CB4D9497BEAC2ED82F87 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/GoogleUserMessagingPlatform/GoogleUserMessagingPlatform-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/GoogleUserMessagingPlatform/GoogleUserMessagingPlatform-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/GoogleUserMessagingPlatform/GoogleUserMessagingPlatform-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		66A327D6531F5F426DC053E16820F61D /* Copy generated compatibility header */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h",
+				"${PODS_ROOT}/Headers/Public/Google_Mobile_Ads_SDK/Google-Mobile-Ads-SDK.modulemap",
+				"${PODS_ROOT}/Headers/Public/Google_Mobile_Ads_SDK/Google-Mobile-Ads-SDK-umbrella.h",
+			);
+			name = "Copy generated compatibility header";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap",
+				"${BUILT_PRODUCTS_DIR}/Google-Mobile-Ads-SDK-umbrella.h",
+				"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "COMPATIBILITY_HEADER_PATH=\"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h\"\nMODULE_MAP_PATH=\"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap\"\n\nditto \"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h\" \"${COMPATIBILITY_HEADER_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/Google_Mobile_Ads_SDK/Google-Mobile-Ads-SDK.modulemap\" \"${MODULE_MAP_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/Google_Mobile_Ads_SDK/Google-Mobile-Ads-SDK-umbrella.h\" \"${BUILT_PRODUCTS_DIR}\"\nprintf \"\\n\\nmodule ${PRODUCT_MODULE_NAME}.Swift {\\n  header \\\"${COMPATIBILITY_HEADER_PATH}\\\"\\n  requires objc\\n}\\n\" >> \"${MODULE_MAP_PATH}\"\n";
+		};
+		81A7852CA39630117D288801972030A3 /* Copy generated compatibility header */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h",
+				"${PODS_ROOT}/Headers/Public/SnapKit/SnapKit.modulemap",
+				"${PODS_ROOT}/Headers/Public/SnapKit/SnapKit-umbrella.h",
+			);
+			name = "Copy generated compatibility header";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap",
+				"${BUILT_PRODUCTS_DIR}/SnapKit-umbrella.h",
+				"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "COMPATIBILITY_HEADER_PATH=\"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h\"\nMODULE_MAP_PATH=\"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap\"\n\nditto \"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h\" \"${COMPATIBILITY_HEADER_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/SnapKit/SnapKit.modulemap\" \"${MODULE_MAP_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/SnapKit/SnapKit-umbrella.h\" \"${BUILT_PRODUCTS_DIR}\"\nprintf \"\\n\\nmodule ${PRODUCT_MODULE_NAME}.Swift {\\n  header \\\"${COMPATIBILITY_HEADER_PATH}\\\"\\n  requires objc\\n}\\n\" >> \"${MODULE_MAP_PATH}\"\n";
+		};
+		D2DE458DBEA32B4F396BAD87763CC683 /* Copy generated compatibility header */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h",
+				"${PODS_ROOT}/Headers/Public/Disk/Disk.modulemap",
+				"${PODS_ROOT}/Headers/Public/Disk/Disk-umbrella.h",
+			);
+			name = "Copy generated compatibility header";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap",
+				"${BUILT_PRODUCTS_DIR}/Disk-umbrella.h",
+				"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "COMPATIBILITY_HEADER_PATH=\"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h\"\nMODULE_MAP_PATH=\"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap\"\n\nditto \"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h\" \"${COMPATIBILITY_HEADER_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/Disk/Disk.modulemap\" \"${MODULE_MAP_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/Disk/Disk-umbrella.h\" \"${BUILT_PRODUCTS_DIR}\"\nprintf \"\\n\\nmodule ${PRODUCT_MODULE_NAME}.Swift {\\n  header \\\"${COMPATIBILITY_HEADER_PATH}\\\"\\n  requires objc\\n}\\n\" >> \"${MODULE_MAP_PATH}\"\n";
+		};
+		EA5CB3C961F902835E8B0C411B204015 /* Copy generated compatibility header */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h",
+				"${PODS_ROOT}/Headers/Public/Alamofire/Alamofire.modulemap",
+				"${PODS_ROOT}/Headers/Public/Alamofire/Alamofire-umbrella.h",
+			);
+			name = "Copy generated compatibility header";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap",
+				"${BUILT_PRODUCTS_DIR}/Alamofire-umbrella.h",
+				"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "COMPATIBILITY_HEADER_PATH=\"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h\"\nMODULE_MAP_PATH=\"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap\"\n\nditto \"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h\" \"${COMPATIBILITY_HEADER_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/Alamofire/Alamofire.modulemap\" \"${MODULE_MAP_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/Alamofire/Alamofire-umbrella.h\" \"${BUILT_PRODUCTS_DIR}\"\nprintf \"\\n\\nmodule ${PRODUCT_MODULE_NAME}.Swift {\\n  header \\\"${COMPATIBILITY_HEADER_PATH}\\\"\\n  requires objc\\n}\\n\" >> \"${MODULE_MAP_PATH}\"\n";
+		};
+		F191739643516A8C40654DD77619B1F8 /* Copy generated compatibility header */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h",
+				"${PODS_ROOT}/Headers/Public/KeychainAccess/KeychainAccess.modulemap",
+				"${PODS_ROOT}/Headers/Public/KeychainAccess/KeychainAccess-umbrella.h",
+			);
+			name = "Copy generated compatibility header";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap",
+				"${BUILT_PRODUCTS_DIR}/KeychainAccess-umbrella.h",
+				"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "COMPATIBILITY_HEADER_PATH=\"${BUILT_PRODUCTS_DIR}/Swift Compatibility Header/${PRODUCT_MODULE_NAME}-Swift.h\"\nMODULE_MAP_PATH=\"${BUILT_PRODUCTS_DIR}/${PRODUCT_MODULE_NAME}.modulemap\"\n\nditto \"${DERIVED_SOURCES_DIR}/${PRODUCT_MODULE_NAME}-Swift.h\" \"${COMPATIBILITY_HEADER_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/KeychainAccess/KeychainAccess.modulemap\" \"${MODULE_MAP_PATH}\"\nditto \"${PODS_ROOT}/Headers/Public/KeychainAccess/KeychainAccess-umbrella.h\" \"${BUILT_PRODUCTS_DIR}\"\nprintf \"\\n\\nmodule ${PRODUCT_MODULE_NAME}.Swift {\\n  header \\\"${COMPATIBILITY_HEADER_PATH}\\\"\\n  requires objc\\n}\\n\" >> \"${MODULE_MAP_PATH}\"\n";
+		};
+		F4CCD70526D94A7E0AC7DCA7B2DC2868 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Google-Mobile-Ads-SDK/Google-Mobile-Ads-SDK-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Google-Mobile-Ads-SDK/Google-Mobile-Ads-SDK-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Google-Mobile-Ads-SDK/Google-Mobile-Ads-SDK-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0526174DF2821DCDDC79C608D7EA2BD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2D7A8DEE0D8CB5F0ECDF9B170A05D117 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9737549B433BBC4FB22170539196820 /* AFError.swift in Sources */,
+				A9A59652D3C7EB38D098FD02431CC110 /* Alamofire.swift in Sources */,
+				05958A7F00CC15F497B1DCC58FC7A1BC /* Alamofire-dummy.m in Sources */,
+				ADF969738D561CCEF9E0AF73DA4182A5 /* AlamofireExtended.swift in Sources */,
+				FB8291600829EDD30A818012FBF04EC3 /* AuthenticationInterceptor.swift in Sources */,
+				A4ECF16B6B341717484E46AE970C7F40 /* CachedResponseHandler.swift in Sources */,
+				F9F2640DA76EA0FE312AF6841A32652B /* Combine.swift in Sources */,
+				92C542195D6FAB96F07CE12709AC974C /* Concurrency.swift in Sources */,
+				E15B015757395E0457FB21210518CF12 /* DataRequest.swift in Sources */,
+				29528233D79DCBD33C91E88FF6F47A4B /* DataStreamRequest.swift in Sources */,
+				0DB6F3625769FFFDE38E93F1CE63DA2D /* DispatchQueue+Alamofire.swift in Sources */,
+				18FD2848AA240D412A42CE34FA119EA0 /* DownloadRequest.swift in Sources */,
+				1C30E2BF3980E0B29359B2F2DCB7A57A /* EventMonitor.swift in Sources */,
+				8D5348A1D096978585EBEECFC9956437 /* HTTPHeaders.swift in Sources */,
+				1F1EF3C260FBDCC2A837A996DEC2E4FA /* HTTPMethod.swift in Sources */,
+				E4C8354A1E8C04CCF022658655D9BB15 /* MultipartFormData.swift in Sources */,
+				ABDF8104BEEC2664316083306F57805C /* MultipartUpload.swift in Sources */,
+				68C0DE5F6DF0F2FF9DD0E4E31205663F /* NetworkReachabilityManager.swift in Sources */,
+				D65C17F2BC9442408CC7B72B18920E44 /* Notifications.swift in Sources */,
+				CFB80B6B05D74EEAD03CB2AB55E4A098 /* OfflineRetrier.swift in Sources */,
+				FFBD361600B173D0850CD012ADEFDDB9 /* OperationQueue+Alamofire.swift in Sources */,
+				488EA4BBC3282D4D33DF1BC69E1CF502 /* ParameterEncoder.swift in Sources */,
+				D5BA6D553F4E60C202F62A41E154C8E3 /* ParameterEncoding.swift in Sources */,
+				B06E35EE5B408FDCFBFEB00AE8FF6068 /* Protected.swift in Sources */,
+				1D87D8833208F72F155C60BB14AB6733 /* RedirectHandler.swift in Sources */,
+				56FD830BB8A6A0674FB6CBB01A576C0A /* Request.swift in Sources */,
+				FAF64DD4487F118EA588323E81D3CAE0 /* RequestCompression.swift in Sources */,
+				3ABC064C17A4E752C7142B2047BE0523 /* RequestInterceptor.swift in Sources */,
+				DD1DAF6C3E3EEE9D4669F18DAEEF1B3E /* RequestTaskMap.swift in Sources */,
+				5D60D348F440420C78538A4A0241E91A /* Response.swift in Sources */,
+				AA56A404CCE6FE4FCF7A8D3965E52AEE /* ResponseSerialization.swift in Sources */,
+				CDDAA0550C7E57D253488D2C32C9B271 /* Result+Alamofire.swift in Sources */,
+				8253C54AEFF635142E02EA83A54CE292 /* RetryPolicy.swift in Sources */,
+				E878F1EFC227B38A224287E71FDE9816 /* ServerTrustEvaluation.swift in Sources */,
+				FAA68C36A45494F6B2861C659081EAEB /* Session.swift in Sources */,
+				4527D75219102B71AA915279B8B3E126 /* SessionDelegate.swift in Sources */,
+				3AA27EFBCA28E0D3FAFA3BA23F9C2A76 /* StringEncoding+Alamofire.swift in Sources */,
+				ABD75573071D56928BD1FF205FBE4233 /* UploadRequest.swift in Sources */,
+				9DBA762BE0766F8AFB6F62624E649C7E /* URLConvertible+URLRequestConvertible.swift in Sources */,
+				E1BDE5B4EF39A1A331198BB3A1E6DDE6 /* URLEncodedFormEncoder.swift in Sources */,
+				74786AB76D1C901F6AFF92454FB82628 /* URLRequest+Alamofire.swift in Sources */,
+				5B3B5DFDA61A90FC0423CB4931149C50 /* URLSessionConfiguration+Alamofire.swift in Sources */,
+				E18A40B6977EDD191695ABC6C65C3756 /* Validation.swift in Sources */,
+				AA6B10CFECA631310BC407A0864D489F /* WebSocketRequest.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D9754025AE15D104C458BBD059F9B1A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F36626F21159F178A5B8644784709F8F /* SVIndefiniteAnimatedView.m in Sources */,
+				C58FCD7ECB0C7D14E5E5FAB76E22EEA3 /* SVProgressAnimatedView.m in Sources */,
+				3ACD20B11A890C63F19DCA4798561FE4 /* SVProgressHUD.m in Sources */,
+				E7A44EBAC62F50F2AF3EBC40EF5DE945 /* SVProgressHUD-dummy.m in Sources */,
+				6A8816A9BD17085FB1B6E96584B591DB /* SVRadialGradientLayer.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		54C58890E437C9DE930E4BB0A349EF7D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		55FFB01A96B271031F96EDAD354AAD9D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F95C7871E1E96C50D37A39272C982159 /* Disk.swift in Sources */,
+				2F6F1F81F6C33CA11A0F11F5B093D9CE /* Disk+[Data].swift in Sources */,
+				ED1EEEF998E0DDBE0FD09D263FA0E23C /* Disk+[UIImage].swift in Sources */,
+				27B2531569839175D7CF39FC124946AC /* Disk+Codable.swift in Sources */,
+				93E4B60B0688051449C5E3E72A0CC633 /* Disk+Data.swift in Sources */,
+				DAB2190ED2A14EAA4501351A2A33A792 /* Disk+Errors.swift in Sources */,
+				F19020CBA69FF938D706FFAAD735D3F7 /* Disk+Helpers.swift in Sources */,
+				BDE842B5A5D32DF19C90884525458D52 /* Disk+InternalHelpers.swift in Sources */,
+				B9B4CBA882F187A67B3AC66690C163B4 /* Disk+UIImage.swift in Sources */,
+				2EE2CD7CA29A527562C64F12CFAB0BA0 /* Disk+VolumeInformation.swift in Sources */,
+				8CF6ACD1825B76CC114B62D93C0D6E2C /* Disk-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		619341EB2808D707FE048BC10FF11BE1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		90F02B0327982DF010D5480CF4E8DF92 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				893DC1A379E51135144E61DCB71ED5D1 /* Keychain.swift in Sources */,
+				EAC2CFA5475ECFFB4FCAC30E6CC33B1A /* KeychainAccess-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A38AA41AC07F86F361A04A51834676FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B6DF0B07891BC86FE4BF2DD81EB84F8 /* Google-Mobile-Ads-SDK-dummy.m in Sources */,
+				F40FD11049519721266A6E2CB03C4561 /* GoogleMobileAdsPlaceholder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B62497626CC21A01325253692076C1E9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF0E837C9C6DD64CA224C1D95E04DBE4 /* Pods-SmartThings-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC792CAB4D6F4EAEC9B95C3AE5DE38B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				946D731575C784E94435119ACC5B9602 /* Constraint.swift in Sources */,
+				E91507F627D5CDB1E9D9CA3565F40E7F /* ConstraintAttributes.swift in Sources */,
+				4B2B7AE228F88AC40795A9C8122485EA /* ConstraintConfig.swift in Sources */,
+				5DB51E5A28FE672A0ACA8A9B10A5EB90 /* ConstraintConstantTarget.swift in Sources */,
+				A5E443B8815A170C42E62A226A7EA13A /* ConstraintDescription.swift in Sources */,
+				D60F2D4A96074CF4A53E536DC8F1EDAF /* ConstraintDirectionalInsets.swift in Sources */,
+				D3B9319C676C514D4FD36B1097B586FE /* ConstraintDirectionalInsetTarget.swift in Sources */,
+				CD523709255081D56795EE516E059EF4 /* ConstraintDSL.swift in Sources */,
+				F3BD03FB17FC905C5C0B5E2409BAFCE4 /* ConstraintInsets.swift in Sources */,
+				3B047C27DB48E1687D9682985EB6EF92 /* ConstraintInsetTarget.swift in Sources */,
+				B6F35F0E6F724CBE21F668FEEFF1C4BB /* ConstraintItem.swift in Sources */,
+				A681FEB63D5126FEFD79803D78234552 /* ConstraintLayoutGuide.swift in Sources */,
+				B58BE90B55D3B92327F2293999307EFD /* ConstraintLayoutGuide+Extensions.swift in Sources */,
+				547D59F17908056C10D4FEFA4ECF9C91 /* ConstraintLayoutGuideDSL.swift in Sources */,
+				0B782DDAD35AF85D6483412B8F0BF0AA /* ConstraintLayoutSupport.swift in Sources */,
+				A8CA0592C27556EB1C99B1D04DF933C0 /* ConstraintLayoutSupportDSL.swift in Sources */,
+				C59D8B10EC0FA7FD974FF17C58F42187 /* ConstraintMaker.swift in Sources */,
+				3D7AD9BE062F9335276D43B7821E4646 /* ConstraintMakerEditable.swift in Sources */,
+				03B827701E09296D2EF4084429A731E9 /* ConstraintMakerExtendable.swift in Sources */,
+				5CFEFF08222DC24E190B310BA7B66DC2 /* ConstraintMakerFinalizable.swift in Sources */,
+				2F5F9254E75397749B6F90CAF564DC1F /* ConstraintMakerPrioritizable.swift in Sources */,
+				9E9BBE47F387561308057939E445AEF3 /* ConstraintMakerRelatable.swift in Sources */,
+				DA1988247D13ECED38B52765FC45D029 /* ConstraintMakerRelatable+Extensions.swift in Sources */,
+				7618A3FED886E8984BB4482B07E332B6 /* ConstraintMultiplierTarget.swift in Sources */,
+				41514EE64374C7FB6E19B45D45DA30B3 /* ConstraintOffsetTarget.swift in Sources */,
+				8EEB4FB26A4BAE9A9430F6B1FCC474A0 /* ConstraintPriority.swift in Sources */,
+				F65893DF563D260D33302D53E7646E53 /* ConstraintPriorityTarget.swift in Sources */,
+				DD00760FBBAAD9289520FA28118E313F /* ConstraintRelatableTarget.swift in Sources */,
+				BFFF409C8F10E3FA5DE8E13A23E4E44B /* ConstraintRelation.swift in Sources */,
+				8A13B9D23FB120E7B0D4EFE9FD62C1B8 /* ConstraintView.swift in Sources */,
+				E08AFE480051220400334EF71BE2F26A /* ConstraintView+Extensions.swift in Sources */,
+				6323C33C8E13DA9D244EBCBA256AAC99 /* ConstraintViewDSL.swift in Sources */,
+				688D3B76DCB9CA531CDE210CF718FBC6 /* Debugging.swift in Sources */,
+				B55817186A4EAD1580F4C7EC8100105E /* LayoutConstraint.swift in Sources */,
+				50761F5BC09B71C27D746E17E666A6E9 /* LayoutConstraintItem.swift in Sources */,
+				FDCC5FF832727E627E15CCF30684EF40 /* SnapKit-dummy.m in Sources */,
+				E859EABD408630380D8E4A91E031E9B7 /* Typealiases.swift in Sources */,
+				07DD53BCCD42D098B71FEEA5AD2C12A0 /* UILayoutSupport+Extensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DFDC1FFD1BF41FAAA81016086A2A43A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		06049643401F350837FA886CCDCEC7D4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "GoogleUserMessagingPlatform-UserMessagingPlatformResources";
+			target = 63A7C675C13F87669AF56006D943998B /* GoogleUserMessagingPlatform-UserMessagingPlatformResources */;
+			targetProxy = 97707692F36B68C9551D5BB78C51622B /* PBXContainerItemProxy */;
+		};
+		0C4817684DF85DF29A9605533CEE6526 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Google-Mobile-Ads-SDK-GoogleMobileAdsResources";
+			target = 36FD0958A0EC4A0FCF599E9B22719B03 /* Google-Mobile-Ads-SDK-GoogleMobileAdsResources */;
+			targetProxy = 119F417A72CC8E3C2A5ADC2B1BF1305F /* PBXContainerItemProxy */;
+		};
+		39FD9FBC5E4FA6F7E96D3D8470F734E1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Alamofire;
+			target = EAAA1AD3A8A1B59AB91319EE40752C6D /* Alamofire */;
+			targetProxy = 36BAEDA0445DCDD0161E95B6A0EEABEE /* PBXContainerItemProxy */;
+		};
+		4504FB96E19006C222F524737D468D72 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = GoogleUserMessagingPlatform;
+			target = 458B188365A307B3C128ABF524D1A3E3 /* GoogleUserMessagingPlatform */;
+			targetProxy = AF8C74F0C79EBD396679F72B38BEE02C /* PBXContainerItemProxy */;
+		};
+		554A026B6FAAA3998F0326DFB6BD0B88 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Alamofire-Alamofire";
+			target = 976126A1CE06DC6E162563800E1BDF14 /* Alamofire-Alamofire */;
+			targetProxy = 1BE48B956F6CC9A63B3B5E467315644E /* PBXContainerItemProxy */;
+		};
+		7D1B907ABD98D5C3BB9DE3A6590E1DAD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SVProgressHUD;
+			target = 1C8D67D8B72D6BA42CCEDB648537A340 /* SVProgressHUD */;
+			targetProxy = 05F0C0B3D5DAC0221934EEC618F91186 /* PBXContainerItemProxy */;
+		};
+		7E6350F76B57E2616321D302BEE1B2DD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Google-Mobile-Ads-SDK";
+			target = FEA3B3A570634836C0457F3D7CEF1699 /* Google-Mobile-Ads-SDK */;
+			targetProxy = D4490322CB7D2B9469FBC5CFFDCDDF14 /* PBXContainerItemProxy */;
+		};
+		A6BB830001E8ABC32996946AC6FA5FD3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = GoogleUserMessagingPlatform;
+			target = 458B188365A307B3C128ABF524D1A3E3 /* GoogleUserMessagingPlatform */;
+			targetProxy = 6D6F50A0B5BB6C3B80E57A2B3410CB79 /* PBXContainerItemProxy */;
+		};
+		A9DB5F23713E27979747C60E523B01DF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "SnapKit-SnapKit_Privacy";
+			target = 8A8DB685241263AFDF5E6B20FE67B93A /* SnapKit-SnapKit_Privacy */;
+			targetProxy = EF831E57FDD95442F341C0160C3901EC /* PBXContainerItemProxy */;
+		};
+		C4B7F209EE1D21D663DA9437C00A0EE0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = KeychainAccess;
+			target = 615C831BCE925ED486B225B87E44926D /* KeychainAccess */;
+			targetProxy = F992483AA66F3347C375266A4FC8106D /* PBXContainerItemProxy */;
+		};
+		D3890248C9CA4C1BEEDD68D13EA58735 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Disk;
+			target = 914C00A85014D51C5BD9DC8C6E07C79F /* Disk */;
+			targetProxy = 105B6805AF11B5C713C24F596C894BAE /* PBXContainerItemProxy */;
+		};
+		D7FF93BB5180458FC58C0BD1B0730807 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SnapKit;
+			target = 19622742EBA51E823D6DAE3F8CDBFAD4 /* SnapKit */;
+			targetProxy = E9110119EBC1D86C948D10EB2C0C5123 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05E4485B3E321F31561098CD6F60E899 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 09348B5029B403B732F29DB9C7FD283D /* Disk.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Disk/Disk-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = Headers/Public/Disk/Disk.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = Disk;
+				PRODUCT_NAME = Disk;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		06C8887C8BBF0DF00D1F006B2060C5DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4C76C9B8F1C50E8C35BE2497CF656C47 /* Google-Mobile-Ads-SDK.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Google-Mobile-Ads-SDK/Google-Mobile-Ads-SDK-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = "Headers/Public/Google_Mobile_Ads_SDK/Google-Mobile-Ads-SDK.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = Google_Mobile_Ads_SDK;
+				PRODUCT_NAME = "Google-Mobile-Ads-SDK";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.3;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2FF711B6F488908F2237BE30172B48C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D269B13470781464CA04C5A25C802E44 /* GoogleUserMessagingPlatform.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/GoogleUserMessagingPlatform";
+				IBSC_MODULE = GoogleUserMessagingPlatform;
+				INFOPLIST_FILE = "Target Support Files/GoogleUserMessagingPlatform/ResourceBundle-UserMessagingPlatformResources-GoogleUserMessagingPlatform-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = UserMessagingPlatformResources;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		30D57E6DDEE5096C634B46894ADB91B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 420D698F143D06FC2490280B2DE043F5 /* Google-Mobile-Ads-SDK.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/Google-Mobile-Ads-SDK";
+				IBSC_MODULE = Google_Mobile_Ads_SDK;
+				INFOPLIST_FILE = "Target Support Files/Google-Mobile-Ads-SDK/ResourceBundle-GoogleMobileAdsResources-Google-Mobile-Ads-SDK-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = GoogleMobileAdsResources;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		44287BA95EC02A92BF3EEC519CFB0843 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4C76C9B8F1C50E8C35BE2497CF656C47 /* Google-Mobile-Ads-SDK.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/Google-Mobile-Ads-SDK";
+				IBSC_MODULE = Google_Mobile_Ads_SDK;
+				INFOPLIST_FILE = "Target Support Files/Google-Mobile-Ads-SDK/ResourceBundle-GoogleMobileAdsResources-Google-Mobile-Ads-SDK-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = GoogleMobileAdsResources;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		4670D7DC1A7FA38F76C691B023250126 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1F644A589882CE240642E0A0B1EF5DED /* GoogleUserMessagingPlatform.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4E5D8D287E5CCA5382B2A78CE5037E36 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5601B9FC8A055F6491271338864B1A95 /* SnapKit.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/SnapKit/SnapKit-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = Headers/Public/SnapKit/SnapKit.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = SnapKit;
+				PRODUCT_NAME = SnapKit;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5F517AF60EE5BEC2ED649EB8AC54A7DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 98459BF991F564EB4ED97AB3427FA1CF /* SnapKit.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/SnapKit";
+				IBSC_MODULE = SnapKit;
+				INFOPLIST_FILE = "Target Support Files/SnapKit/ResourceBundle-SnapKit_Privacy-SnapKit-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = SnapKit_Privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		6CA2D6CA19E54566733B030279628D44 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A295C26F4278A7FB22F2EA45AC934EBA /* Disk.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Disk/Disk-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = Headers/Public/Disk/Disk.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = Disk;
+				PRODUCT_NAME = Disk;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6F19447F27D4B95477C3D81C907DA606 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 420D698F143D06FC2490280B2DE043F5 /* Google-Mobile-Ads-SDK.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Google-Mobile-Ads-SDK/Google-Mobile-Ads-SDK-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = "Headers/Public/Google_Mobile_Ads_SDK/Google-Mobile-Ads-SDK.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = Google_Mobile_Ads_SDK;
+				PRODUCT_NAME = "Google-Mobile-Ads-SDK";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.3;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7AC509C1EF337B382699BB8E2FA22177 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0981B82E100F581F5A4B235B32B442A8 /* Alamofire.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Alamofire/Alamofire-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = Headers/Public/Alamofire/Alamofire.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = Alamofire;
+				PRODUCT_NAME = Alamofire;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		82376E4AD1B3AEC11ED4DC0A657C3281 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0981B82E100F581F5A4B235B32B442A8 /* Alamofire.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/Alamofire";
+				IBSC_MODULE = Alamofire;
+				INFOPLIST_FILE = "Target Support Files/Alamofire/ResourceBundle-Alamofire-Alamofire-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = Alamofire;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		828ADB61208926C16F885D0935C5B34E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9820F968CC5B79871291683225E0EFA1 /* SVProgressHUD.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/SVProgressHUD/SVProgressHUD-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = SVProgressHUD;
+				PRODUCT_NAME = SVProgressHUD;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8DE5143C03248BB6CD542DE3963D6F3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		9E406C6AAF85E580207CD97B0044DEAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		A29C2DC9CEF4B48C01A22AABB94DB9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D269B13470781464CA04C5A25C802E44 /* GoogleUserMessagingPlatform.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A7D64B012ACCC95F10B3E343480F22C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5F73AFB4789611A2A471B430ADA40749 /* KeychainAccess.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/KeychainAccess/KeychainAccess-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = Headers/Public/KeychainAccess/KeychainAccess.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = KeychainAccess;
+				PRODUCT_NAME = KeychainAccess;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B5F4BD2930D711AE0975D94C69C91653 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E600E6875CF3F7CB5C5B353D995E83F4 /* Pods-SmartThings.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SmartThings/Pods-SmartThings.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B6DF170153DE1FB71ABD9AE724E9117F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 536D8945A5349C36E65554ED6DF8DDCB /* KeychainAccess.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/KeychainAccess/KeychainAccess-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = Headers/Public/KeychainAccess/KeychainAccess.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = KeychainAccess;
+				PRODUCT_NAME = KeychainAccess;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BAA96F1AA21C3B820FB53FC6617838AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 98459BF991F564EB4ED97AB3427FA1CF /* SnapKit.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/SnapKit/SnapKit-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = Headers/Public/SnapKit/SnapKit.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = SnapKit;
+				PRODUCT_NAME = SnapKit;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C8D66ACACC223453C10CD32A9C238348 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8CCE7CA9388AE22EF26122B771267B47 /* Alamofire.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/Alamofire";
+				IBSC_MODULE = Alamofire;
+				INFOPLIST_FILE = "Target Support Files/Alamofire/ResourceBundle-Alamofire-Alamofire-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = Alamofire;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		CB26DDC5E4B08570A65B76D11D85DBEF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4B3B07DB6D52ECD2C6545FAD8A4E03F1 /* SVProgressHUD.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/SVProgressHUD/SVProgressHUD-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = SVProgressHUD;
+				PRODUCT_NAME = SVProgressHUD;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CE0FF78143A959976BAD58FDD51A2733 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 02A1471CB6C5EA90D3EE71A7EA7B06D3 /* Pods-SmartThings.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SmartThings/Pods-SmartThings.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D427870A926B08493D91E1502D4D462E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1F644A589882CE240642E0A0B1EF5DED /* GoogleUserMessagingPlatform.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/GoogleUserMessagingPlatform";
+				IBSC_MODULE = GoogleUserMessagingPlatform;
+				INFOPLIST_FILE = "Target Support Files/GoogleUserMessagingPlatform/ResourceBundle-UserMessagingPlatformResources-GoogleUserMessagingPlatform-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = UserMessagingPlatformResources;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		D57067E4C64E503A98184DF84653A52E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5601B9FC8A055F6491271338864B1A95 /* SnapKit.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/SnapKit";
+				IBSC_MODULE = SnapKit;
+				INFOPLIST_FILE = "Target Support Files/SnapKit/ResourceBundle-SnapKit_Privacy-SnapKit-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = SnapKit_Privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		F715A4E169459D84AE3B3F317490D009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8CCE7CA9388AE22EF26122B771267B47 /* Alamofire.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/Alamofire/Alamofire-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = Headers/Public/Alamofire/Alamofire.modulemap;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = Alamofire;
+				PRODUCT_NAME = Alamofire;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0156FB7CCC149A417F0003AE9B6FE0CA /* Build configuration list for PBXNativeTarget "Google-Mobile-Ads-SDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				06C8887C8BBF0DF00D1F006B2060C5DF /* Debug */,
+				6F19447F27D4B95477C3D81C907DA606 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0A5955144B612BA925768F1F32498EA7 /* Build configuration list for PBXNativeTarget "Alamofire" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F715A4E169459D84AE3B3F317490D009 /* Debug */,
+				7AC509C1EF337B382699BB8E2FA22177 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1620CF9A2E0CB7A6930833A09FACB217 /* Build configuration list for PBXNativeTarget "SnapKit-SnapKit_Privacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D57067E4C64E503A98184DF84653A52E /* Debug */,
+				5F517AF60EE5BEC2ED649EB8AC54A7DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		185EE6983697C08B73EE5F2672664356 /* Build configuration list for PBXNativeTarget "KeychainAccess" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6DF170153DE1FB71ABD9AE724E9117F /* Debug */,
+				A7D64B012ACCC95F10B3E343480F22C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8DE5143C03248BB6CD542DE3963D6F3A /* Debug */,
+				9E406C6AAF85E580207CD97B0044DEAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		494323119884EB0B33393F4AFAC354D0 /* Build configuration list for PBXAggregateTarget "GoogleUserMessagingPlatform" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A29C2DC9CEF4B48C01A22AABB94DB9CD /* Debug */,
+				4670D7DC1A7FA38F76C691B023250126 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4AB31D1165F184F0E8600AC91CC181CE /* Build configuration list for PBXNativeTarget "SnapKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4E5D8D287E5CCA5382B2A78CE5037E36 /* Debug */,
+				BAA96F1AA21C3B820FB53FC6617838AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4FE5F6080C4E33E6C866866CE2EFEADF /* Build configuration list for PBXNativeTarget "Alamofire-Alamofire" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C8D66ACACC223453C10CD32A9C238348 /* Debug */,
+				82376E4AD1B3AEC11ED4DC0A657C3281 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6292CA5759F271E0F0271813C6E2CEE6 /* Build configuration list for PBXNativeTarget "GoogleUserMessagingPlatform-UserMessagingPlatformResources" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2FF711B6F488908F2237BE30172B48C8 /* Debug */,
+				D427870A926B08493D91E1502D4D462E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7C494AC405DABA3CDC1A20B0098C907C /* Build configuration list for PBXNativeTarget "Pods-SmartThings" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B5F4BD2930D711AE0975D94C69C91653 /* Debug */,
+				CE0FF78143A959976BAD58FDD51A2733 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9CE33E94F60421DDF0EA7C1F9BD5263C /* Build configuration list for PBXNativeTarget "Google-Mobile-Ads-SDK-GoogleMobileAdsResources" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				44287BA95EC02A92BF3EEC519CFB0843 /* Debug */,
+				30D57E6DDEE5096C634B46894ADB91B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B6227E59F348F5EF643043775D84814C /* Build configuration list for PBXNativeTarget "SVProgressHUD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB26DDC5E4B08570A65B76D11D85DBEF /* Debug */,
+				828ADB61208926C16F885D0935C5B34E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B79BE55D877726679B3CD9126ACE3205 /* Build configuration list for PBXNativeTarget "Disk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05E4485B3E321F31561098CD6F60E899 /* Debug */,
+				6CA2D6CA19E54566733B030279628D44 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

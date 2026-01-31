@@ -1,0 +1,6 @@
+module Pods_SmartThings {
+  umbrella header "Pods-SmartThings-umbrella.h"
+
+  export *
+  module * { export * }
+}
